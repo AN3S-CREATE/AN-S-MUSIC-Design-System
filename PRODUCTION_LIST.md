@@ -36,6 +36,7 @@
 - [x] **PROD-024** — Full documentation suite, 5-angle analysis, edge-case playbook, roadmap and asset manifest | Evidence: `an3s-music-design-system/docs/01`–`09`, `README.md`; manifest confirms zero silently skipped items | Date: `2026-12-31`
 - [x] **PROD-025** — Five quality gates pass on delivered package | Evidence: `verify_deliverables.py` PASS (47 text files, 24 unique hexes, 0 unapproved, 16 icons, 16 sprite symbols, 7 rasters, 7 prompt templates), `pytest` 7 passed, `ruff check .` All checks passed, `ruff format --check .` 30 files formatted, `audit_workspace.py` PASS (73 unique colours, 0 unapproved) | Date: `2026-12-31`
 - [x] **PROD-030** — Single-file consolidated AI prompt pack with inline negative/lighting/seed blocks and browser-control handoff guide | Evidence: `an3s-music-design-system/docs/12-ALL-AI-IMAGE-PROMPTS.md` (10 canonical RP prompts + 7 reusable templates, 0 cross-file indirections); manifest `AM-D-006` | Date: `2026-12-31`
+- [x] **PROD-028** — Figma Variables sync payload and CI verification workflow | Evidence: `an3s-music-design-system/integrations/figma/tokens.an3s-music.figma-variables.json` (23 parent + 69 additive exact-hex variables), `scripts/build_figma_variables.py`, `.github/workflows/verify-an3s-music.yml`; deterministic rebuild check confirmed 30 generated artifacts byte-identical | Date: `2026-12-31`
 
 ## In Progress / Partial / Unverified
 
@@ -54,7 +55,7 @@ None — no blockers or security issues identified. Image-generation tool absenc
 
 ### P2
 
-- **PROD-028** — Build Figma Variables sync from `tokens.an3s-music.json` and add CI check wiring | Effort: `M` | File/Area: `an3s-music-design-system/tokens/`, CI workflow | Next Action: generate Figma Variables payload from W3C JSON and run `verify_deliverables.py` in CI. Acceptance Criteria: 0 token drift across JSON/CSS/Tailwind/Figma. Recommended Rationale: prevents long-term token divergence as releases scale.
+None — token sync and CI verification delivered in PROD-028.
 
 ### P3
 

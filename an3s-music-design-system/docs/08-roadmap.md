@@ -35,6 +35,13 @@
 - **KPI:** Flash ceiling <=2 Hz; `prefers-reduced-motion` static fallback verified; LOD3 legible at 64px; LUT/HDRI uses Neon Night only
 - **Status:** SPEC + CSS MOTION COMPLETE; production rig and video `QUEUED_NEXT_BATCH`
 
+## Phase 5A — Design-Ops Sync (PROD-028)
+- **Owner:** Design Systems Lead
+- **Tools:** `scripts/build_figma_variables.py`, `.github/workflows/verify-an3s-music.yml`
+- **Milestone:** Figma Variables payload generated from `tokens.an3s-music.json`; CI runs all 6 quality gates plus deterministic rebuild check
+- **KPI:** 23 parent + 69 additive variables, 0 unapproved hex, 30 generated artifacts byte-identical on rebuild
+- **Status:** COMPLETE (2026-12-31)
+
 ## Phase 5 — Governance, Merch & Release Operations
 - **Owner:** Music Label Creative Director / Legal & IP
 - **Tools:** `docs/06-multi-angle-analysis.md`, `docs/07-edge-case-playbook.md`, `docs/09-asset-manifest.md`, `scripts/verify_deliverables.py`

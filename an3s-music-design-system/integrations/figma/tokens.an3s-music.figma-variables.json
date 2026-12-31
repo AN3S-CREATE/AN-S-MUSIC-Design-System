@@ -1,0 +1,576 @@
+{
+  "schema": "an3s-music-figma-variables-import/v1",
+  "source": "tokens/tokens.an3s-music.json (W3C DTCG)",
+  "parentAuthority": "an3s-design-system@7d2a913, Neon Night, 23 parent tokens unmodified",
+  "conversionRule": "Colour values are exact allowlisted hex strings; the sync importer converts each hex to Figma 0-1 RGBA without altering hue or luminance.",
+  "collections": [
+    {
+      "name": "AN3S Parent / Inherited",
+      "modes": [
+        "Neon Night"
+      ],
+      "variables": [
+        {
+          "name": "an3s.void",
+          "type": "color",
+          "value": "#000000",
+          "description": "The outer black of the key visual: poster and slide bleeds, the far end of `gradient-space`, the base under `Starfield`. Every ink and glow reads on it."
+        },
+        {
+          "name": "an3s.deep-space",
+          "type": "color",
+          "value": "#03041d",
+          "description": "Page ground for every screen, slide, social tile and document, and the fill of panel tab labels. All inks, glows, `pink`, `blue` and `cyan` read on it as text."
+        },
+        {
+          "name": "an3s.panel",
+          "type": "color",
+          "value": "#080a24",
+          "description": "Fill of `Panel` and any surface raised off `deep-space`. The neon edge, not the fill, is what sets a panel apart, so keep the step this small."
+        },
+        {
+          "name": "an3s.nebula",
+          "type": "color",
+          "value": "#250533",
+          "description": "Purple haze in backgrounds (`gradient-space`, `Starfield`). Text on it: `ink`, `ink-soft`, `ink-muted` and the glows only; no `violet` or `blue` marks here."
+        },
+        {
+          "name": "an3s.line",
+          "type": "color",
+          "value": "#d0ccd852",
+          "description": "Hairline dividers between service tiles and rows inside panels. Decorative only (2.1:1 on `deep-space`): never the sole edge of a control."
+        },
+        {
+          "name": "an3s.line-strong",
+          "type": "color",
+          "value": "#b2b1b68c",
+          "description": "Edges that alone mark a control: input, select and checkbox borders (3.4:1 on `deep-space` and `panel`). Decorative dividers stay `line`."
+        },
+        {
+          "name": "an3s.ink",
+          "type": "color",
+          "value": "#ffffff",
+          "description": "Names, headlines, panel tab labels and button labels on `deep-space`, `panel`, `void` and `nebula` (18:1 or better)."
+        },
+        {
+          "name": "an3s.ink-soft",
+          "type": "color",
+          "value": "#e3e5e5",
+          "description": "Body copy and service labels on `deep-space` and `panel` (15:1 or better); softer than `ink` for anything longer than a line."
+        },
+        {
+          "name": "an3s.ink-muted",
+          "type": "color",
+          "value": "#b2b1b6",
+          "description": "Secondary lines (\"INTELLIGENT BUSINESSES\", \"EST. 2003\"), captions and metadata on `deep-space` and `panel` (9:1 or better)."
+        },
+        {
+          "name": "an3s.pink",
+          "type": "color",
+          "value": "#fb49b6",
+          "description": "Neon Pink, the lead pole (the \"3\" of the wordmark, strategy, the human side): panel edges, icon primaries, the first stop of `gradient-neon`. Text on `deep-space` and `panel` (6.2:1 or better)."
+        },
+        {
+          "name": "an3s.violet",
+          "type": "color",
+          "value": "#9020ca",
+          "description": "Neon Violet, only ever between pink and blue: gradient midpoints, the halo ring, nebula light. Strokes and marks on `deep-space` and `panel` (3.0:1 or better); never text."
+        },
+        {
+          "name": "an3s.blue",
+          "type": "color",
+          "value": "#2476f0",
+          "description": "Electric Blue: the Core Work panel edge, smoke and the right side of the halo; the last stop of `gradient-neon`. Text on `deep-space` and `panel` only (4.5:1 or better)."
+        },
+        {
+          "name": "an3s.cyan",
+          "type": "color",
+          "value": "#48e1fd",
+          "description": "Neon Cyan, the tech pole (the \"S\" of the wordmark): icon details, circuit traces, focus. Text on every ground (11.7:1 or better)."
+        },
+        {
+          "name": "an3s.pink-glow",
+          "type": "color",
+          "value": "#f589d7",
+          "description": "Pink as light-emitting type: highlighted words (\"STRATEGIC\") and the first stop of `gradient-glow`, on `deep-space`, `panel` and `nebula` (8.2:1 or better)."
+        },
+        {
+          "name": "an3s.violet-glow",
+          "type": "color",
+          "value": "#d395f0",
+          "description": "Middle stop of `gradient-glow` and violet highlighted words, on `deep-space`, `panel` and `nebula` (8.1:1 or better)."
+        },
+        {
+          "name": "an3s.cyan-glow",
+          "type": "color",
+          "value": "#85f5fd",
+          "description": "Cyan as light-emitting type: highlighted words (\"GROWTH ADVISOR\") and the last stop of `gradient-glow`, on `deep-space`, `panel` and `nebula` (14:1 or better)."
+        },
+        {
+          "name": "an3s.on-glow",
+          "type": "color",
+          "value": "{deep-space}",
+          "description": "Label and icon colour on a glow fill: the `Button` glow variant and anything filled with `gradient-glow` (8.9:1 or better on `pink-glow`, `violet-glow` and `cyan-glow`)."
+        },
+        {
+          "name": "an3s.link",
+          "type": "color",
+          "value": "{cyan-glow}",
+          "description": "Links in running text, always underlined, on `deep-space` and `panel`."
+        },
+        {
+          "name": "an3s.focus",
+          "type": "color",
+          "value": "{cyan}",
+          "description": "Keyboard focus colour, drawn by the `focus-ring` shadow; 12:1 or better on `deep-space` and `panel`."
+        },
+        {
+          "name": "an3s.danger",
+          "type": "color",
+          "value": "#f2564a",
+          "description": "Errors, failed states and destructive actions: text and icons on `deep-space` and `panel` (5.7:1 or better), tints behind danger text at 20% at most, fills under an `on-danger` label. Always with a word or icon: it sits close to `pink` in lightness."
+        },
+        {
+          "name": "an3s.on-danger",
+          "type": "color",
+          "value": "{deep-space}",
+          "description": "Label and icon colour on a `danger` fill (5.9:1)."
+        },
+        {
+          "name": "an3s.success",
+          "type": "color",
+          "value": "#8af5b6",
+          "description": "Confirmations and completed states: text and icons on `deep-space` and `panel` (14:1 or better), tints behind them, fills under an `on-success` label. Always with a word or icon."
+        },
+        {
+          "name": "an3s.on-success",
+          "type": "color",
+          "value": "{deep-space}",
+          "description": "Label and icon colour on a `success` fill (15:1)."
+        }
+      ]
+    },
+    {
+      "name": "AN3S-Music / Additive",
+      "modes": [
+        "Neon Night"
+      ],
+      "variables": [
+        {
+          "name": "music.audio.sub-bass",
+          "type": "color",
+          "value": "#fb49b6",
+          "description": "20-120 Hz lead low end; pink asks."
+        },
+        {
+          "name": "music.audio.mid-harmonic",
+          "type": "color",
+          "value": "#9020ca",
+          "description": "Harmony and reverb bridge only; never text."
+        },
+        {
+          "name": "music.audio.treble",
+          "type": "color",
+          "value": "#48e1fd",
+          "description": "6 kHz plus transient detail; cyan answers."
+        },
+        {
+          "name": "music.audio.played-wave",
+          "type": "color",
+          "value": "#fb49b6",
+          "description": "Elapsed portion of the waveform scrubber."
+        },
+        {
+          "name": "music.audio.buffered-wave",
+          "type": "color",
+          "value": "#48e1fd",
+          "description": "Buffered or unplayed waveform region."
+        },
+        {
+          "name": "music.audio.playhead",
+          "type": "color",
+          "value": "#ffffff",
+          "description": "Chaos Gap playhead hairline on deep-space."
+        },
+        {
+          "name": "music.audio.peak-clip",
+          "type": "color",
+          "value": "#f2564a",
+          "description": "Peak or clip warning; always paired with a word or icon."
+        },
+        {
+          "name": "music.audio.mastered",
+          "type": "color",
+          "value": "#8af5b6",
+          "description": "Mastered and ready state; always paired with a word or icon."
+        },
+        {
+          "name": "music.audio.signal-glow-start",
+          "type": "color",
+          "value": "#f589d7",
+          "description": "First stop of audio-reactive gradient-glow."
+        },
+        {
+          "name": "music.audio.signal-glow-mid",
+          "type": "color",
+          "value": "#d395f0",
+          "description": "Midpoint of audio-reactive gradient-glow."
+        },
+        {
+          "name": "music.audio.signal-glow-end",
+          "type": "color",
+          "value": "#85f5fd",
+          "description": "Last stop of audio-reactive gradient-glow."
+        },
+        {
+          "name": "music.audio.explicit-ground",
+          "type": "color",
+          "value": "#03041d",
+          "description": "Ground of the custom explicit-content badge."
+        },
+        {
+          "name": "music.audio.explicit-edge",
+          "type": "color",
+          "value": "#fb49b6",
+          "description": "2px neon edge of the explicit-content badge."
+        },
+        {
+          "name": "music.audio.explicit-ink",
+          "type": "color",
+          "value": "#ffffff",
+          "description": "Label ink of the explicit-content badge."
+        },
+        {
+          "name": "music.glow.ambient-pink",
+          "type": "shadow",
+          "value": "0 0 14px #fb49b659, 0 0 40px #fb49b626",
+          "description": "Ambient bloom around pink-led music elements."
+        },
+        {
+          "name": "music.glow.ambient-blue",
+          "type": "shadow",
+          "value": "0 0 14px #2476f066, 0 0 40px #2476f02e",
+          "description": "Ambient bloom around blue-led music elements."
+        },
+        {
+          "name": "music.glow.focus-cyan",
+          "type": "shadow",
+          "value": "0 0 12px #48e1fd66, 0 0 32px #48e1fd26",
+          "description": "Active halo, scrubber hover and treble pulse bloom."
+        },
+        {
+          "name": "music.glow.stage-wall",
+          "type": "shadow",
+          "value": "0 0 40px #2476f066, 0 0 96px #2476f02e",
+          "description": "Large-format LED stage separation glow; never cast as a drop shadow."
+        },
+        {
+          "name": "music.glow.zero-glow",
+          "type": "shadow",
+          "value": "none",
+          "description": "Mandatory fallback at <120px wordmark width and in print."
+        },
+        {
+          "name": "music.space.space-9",
+          "type": "dimension",
+          "value": "96px",
+          "description": "Chaos Gap vertical breathing band in 16:9 compositions."
+        },
+        {
+          "name": "music.space.space-10",
+          "type": "dimension",
+          "value": "144px",
+          "description": "Outer safe framing for 3000x3000 release artwork."
+        },
+        {
+          "name": "music.radius.radius-wave",
+          "type": "dimension",
+          "value": "9999px",
+          "description": "Rounded waveform bar caps and halo arcs."
+        },
+        {
+          "name": "music.radius.radius-chip",
+          "type": "dimension",
+          "value": "6px",
+          "description": "BPM, key and catalog metadata chips."
+        },
+        {
+          "name": "music.z.starfield",
+          "type": "number",
+          "value": "0",
+          "description": "Deep-space ground and pinpoint stars."
+        },
+        {
+          "name": "music.z.nebula-smoke",
+          "type": "number",
+          "value": "10",
+          "description": "Purple nebula haze plus pink left smoke and blue right smoke."
+        },
+        {
+          "name": "music.z.soundwave-circuit",
+          "type": "number",
+          "value": "20",
+          "description": "Audio-reactive waveform and upper-left cyan circuit traces."
+        },
+        {
+          "name": "music.z.halo",
+          "type": "number",
+          "value": "30",
+          "description": "Single pink-to-blue neon halo ring."
+        },
+        {
+          "name": "music.z.character",
+          "type": "number",
+          "value": "40",
+          "description": "Tier 1, 2 or 3 character layer."
+        },
+        {
+          "name": "music.z.hud-panel",
+          "type": "number",
+          "value": "50",
+          "description": "Raised panels and player HUD."
+        },
+        {
+          "name": "music.z.notched-tab",
+          "type": "number",
+          "value": "60",
+          "description": "Notched panel tab labels."
+        },
+        {
+          "name": "music.z.cta-modal",
+          "type": "number",
+          "value": "70",
+          "description": "Chaos Gap pre-save and ticket CTA."
+        },
+        {
+          "name": "music.z.focus",
+          "type": "number",
+          "value": "80",
+          "description": "Keyboard focus ring."
+        },
+        {
+          "name": "music.safeArea.release-master",
+          "type": "string",
+          "value": "3000x3000",
+          "description": "1:1 flagship release artwork master; legible at 64x64."
+        },
+        {
+          "name": "music.safeArea.dsp-thumbnail-min",
+          "type": "string",
+          "value": "64x64",
+          "description": "Minimum DSP legibility test target."
+        },
+        {
+          "name": "music.safeArea.canvas-vertical",
+          "type": "string",
+          "value": "1080x1920",
+          "description": "9:16 Spotify Canvas and vertical stage loop."
+        },
+        {
+          "name": "music.safeArea.canvas-center-clear",
+          "type": "string",
+          "value": "720x960",
+          "description": "Center zone kept clear of player chrome overlays."
+        },
+        {
+          "name": "music.safeArea.youtube-thumbnail",
+          "type": "string",
+          "value": "1280x720",
+          "description": "16:9 YouTube thumbnail."
+        },
+        {
+          "name": "music.safeArea.youtube-banner",
+          "type": "string",
+          "value": "2560x1440",
+          "description": "YouTube channel banner canvas."
+        },
+        {
+          "name": "music.safeArea.youtube-mobile-safe",
+          "type": "string",
+          "value": "1546x423",
+          "description": "Centered mobile crop safe zone inside the banner."
+        },
+        {
+          "name": "music.safeArea.spotify-artist-header",
+          "type": "string",
+          "value": "2660x1140",
+          "description": "Spotify artist header canvas."
+        },
+        {
+          "name": "music.safeArea.og-card",
+          "type": "string",
+          "value": "1200x630",
+          "description": "Link preview and Open Graph card."
+        },
+        {
+          "name": "music.safeArea.social-portrait",
+          "type": "string",
+          "value": "1080x1350",
+          "description": "Inherited 4:5 social portrait tile."
+        },
+        {
+          "name": "music.safeArea.vinyl-label-diameter",
+          "type": "dimension",
+          "value": "100mm",
+          "description": "12-inch vinyl center label diameter; spindle hole 7.24mm."
+        },
+        {
+          "name": "music.safeArea.vinyl-spindle-safe",
+          "type": "dimension",
+          "value": "12mm",
+          "description": "Radius kept free of type and marks around the spindle hole."
+        },
+        {
+          "name": "music.safeArea.album-title-inset",
+          "type": "dimension",
+          "value": "72px",
+          "description": "Minimum inset of release title from artwork edges."
+        },
+        {
+          "name": "music.noise.film-grain-min",
+          "type": "number",
+          "value": "0.02",
+          "description": "Minimum monochrome dither over deep-space gradients."
+        },
+        {
+          "name": "music.noise.film-grain-target",
+          "type": "number",
+          "value": "0.025",
+          "description": "Target 2.5 percent anti-banding film grain."
+        },
+        {
+          "name": "music.noise.film-grain-max",
+          "type": "number",
+          "value": "0.03",
+          "description": "Maximum grain before texture competes with the starfield."
+        },
+        {
+          "name": "music.noise.film-grain-technique",
+          "type": "string",
+          "value": "SVG feTurbulence fractalNoise monochrome overlay at 0.025 opacity",
+          "description": "Required over deep-space and nebula gradients exported to H.264, JPEG or WebP."
+        },
+        {
+          "name": "music.print.cmyk-deep-space",
+          "type": "string",
+          "value": "C100 M85 Y60 K65",
+          "description": "Nearest uncoated CMYK approximation of deep-space; use rich black only."
+        },
+        {
+          "name": "music.print.pantone-pink",
+          "type": "string",
+          "value": "Pantone 219 C",
+          "description": "Nearest coated spot approximation of pink for vinyl labels and apparel."
+        },
+        {
+          "name": "music.print.pantone-cyan",
+          "type": "string",
+          "value": "Pantone 306 C",
+          "description": "Nearest coated spot approximation of cyan for neon outlines."
+        },
+        {
+          "name": "music.print.spot-uv",
+          "type": "string",
+          "value": "Spot UV over pink and cyan neon strokes",
+          "description": "Physical sleeve treatment that restores energy on uncoated stock."
+        },
+        {
+          "name": "music.print.metallic-foil",
+          "type": "string",
+          "value": "Cool silver foil for circuit traces",
+          "description": "Vinyl gatefold, poster and booklet treatment."
+        },
+        {
+          "name": "music.print.reflective-ink",
+          "type": "string",
+          "value": "Reflective ink for outer halo arc",
+          "description": "Stage poster and merch treatment under club lighting."
+        },
+        {
+          "name": "music.print.black-cotton-underbase",
+          "type": "string",
+          "value": "White underbase before neon screen print",
+          "description": "Required so pink and cyan do not sink into black cotton."
+        },
+        {
+          "name": "music.motion.beat-pulse",
+          "type": "string",
+          "value": "60000 / bpm / 4",
+          "description": "1/4-beat halo pulse period derived at runtime from track BPM."
+        },
+        {
+          "name": "music.motion.bar-breath",
+          "type": "string",
+          "value": "4 * 60000 / bpm",
+          "description": "1-bar nebula and smoke breathing period."
+        },
+        {
+          "name": "music.motion.flash-hz-ceiling",
+          "type": "number",
+          "value": "2",
+          "description": "Hard ceiling below 3 Hz for WCAG 2.3.1 photosensitivity compliance."
+        },
+        {
+          "name": "music.motion.ease-drop",
+          "type": "cubicBezier",
+          "value": "cubic-bezier(.2,.7,.2,1)",
+          "description": "Beat-drop reveal and Chaos Gap flash decay."
+        },
+        {
+          "name": "music.motion.ease-halo",
+          "type": "cubicBezier",
+          "value": "cubic-bezier(.65,0,.35,1)",
+          "description": "Halo breathing and orbit arc."
+        },
+        {
+          "name": "music.motion.parallax-starfield",
+          "type": "number",
+          "value": "0.04",
+          "description": "Inherited starfield scroll factor; desktop fine pointer only."
+        },
+        {
+          "name": "music.typography.tabular-numeric",
+          "type": "string",
+          "value": "tabular-nums",
+          "description": "Required for BPM, duration, catalog IDs, chart positions and timestamps."
+        },
+        {
+          "name": "music.typography.track-title",
+          "type": "string",
+          "value": "28px / 36px / 700 / 0.01em",
+          "description": "Montserrat heading style applied to release titles."
+        },
+        {
+          "name": "music.typography.artist-credit",
+          "type": "string",
+          "value": "14px / 18px / 500 / 0.03em",
+          "description": "Uppercase service style for feat. and & credits."
+        },
+        {
+          "name": "music.typography.metadata-chip",
+          "type": "string",
+          "value": "13px / 16px / 500 / 0.24em",
+          "description": "Eyebrow style for key, BPM and catalog chips."
+        },
+        {
+          "name": "music.typography.liner-note",
+          "type": "string",
+          "value": "16px / 26px / 400",
+          "description": "Body style for liner notes and release blurbs."
+        },
+        {
+          "name": "music.typography.lyric-sheet",
+          "type": "string",
+          "value": "16px / 26px / 400 Montserrat Latin Extended",
+          "description": "Bilingual English and Afrikaans lyric sheets; verify diacritics."
+        },
+        {
+          "name": "music.typography.code-stems",
+          "type": "string",
+          "value": "14px / 22px / 400 Cascadia Code",
+          "description": "Stems, AI-production breakdown and DSP metadata tables."
+        }
+      ]
+    }
+  ]
+}

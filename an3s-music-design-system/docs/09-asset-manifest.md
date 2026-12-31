@@ -13,6 +13,8 @@
 | AM-C-005 | Token builder | `CREATED_CODE` | Python 3.14 | Reads `.an3s/tokens.json` verbatim | `scripts/build_tokens.py` |
 | AM-C-006 | Verification | `CREATED_CODE` | Python 3.14 | Hex allowlist, JSON/SVG validity, references, no stubs | `scripts/verify_deliverables.py` |
 | AM-C-007 | Parent tagline & law | `INHERITED` | Verbatim string | Oxford comma preserved; Pink asks, cyan answers | `docs/01-positioning-and-lockups.md` §1 |
+| AM-C-008 | Figma Variables import payload | `CREATED_CODE` | JSON (23 parent + 69 additive variables) | Exact allowlisted hex strings in two collections; hex-to-RGBA conversion deferred to importer | `integrations/figma/tokens.an3s-music.figma-variables.json`, `scripts/build_figma_variables.py` |
+| AM-C-009 | CI verification workflow | `CREATED_CODE` | GitHub Actions YAML | Runs 6 quality gates plus deterministic rebuild check | `.github/workflows/verify-an3s-music.yml` |
 
 ## 2. Class B — Production vectors
 

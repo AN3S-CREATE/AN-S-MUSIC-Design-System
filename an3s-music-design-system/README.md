@@ -29,6 +29,7 @@ One dark theme. **Pink asks, cyan answers.** Parent tagline verbatim: "Fueling g
 | `tokens/character-bible.an3s-music.json` | Machine-readable persona, expressions, visemes, wardrobe, PBR, lighting, rig, anti-drift |
 | `tokens/lora-caption-schema.json` | Trigger token, tags, ratios, seed strategy, caption examples, consent gate |
 | `tokens/ai-prompts.json` | 7 copy-paste `[SLOT]` image/video prompt templates |
+| `integrations/figma/` | Figma Variables import payload (23 parent + 69 additive variables) |
 | `css/an3s-music.css` | Production CSS custom properties, type scale, buttons, panels, player, waveform, grain, reduced-motion and print fallbacks |
 | `css/an3s-music-ui.html` | Working player bar, waveform scrubber, notched-tab tracklist, stems card, Chaos Gap CTA, 48px/20px icon demo |
 | `tailwind/tailwind.an3s-music.config.js` | Ready-to-drop Tailwind theme extension |
