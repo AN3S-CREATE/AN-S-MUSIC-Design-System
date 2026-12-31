@@ -35,6 +35,7 @@
 - [x] **PROD-023** — Character bible, LoRA caption kit, 7 AI prompt templates and 9 execution-ready photoreal render packets | Evidence: `an3s-music-design-system/tokens/character-bible.an3s-music.json`, `tokens/lora-caption-schema.json`, `tokens/ai-prompts.json`, `docs/05-character-bible.md`, `docs/11-render-packets.md` | Date: `2026-12-31`
 - [x] **PROD-024** — Full documentation suite, 5-angle analysis, edge-case playbook, roadmap and asset manifest | Evidence: `an3s-music-design-system/docs/01`–`09`, `README.md`; manifest confirms zero silently skipped items | Date: `2026-12-31`
 - [x] **PROD-025** — Five quality gates pass on delivered package | Evidence: `verify_deliverables.py` PASS (47 text files, 24 unique hexes, 0 unapproved, 16 icons, 16 sprite symbols, 7 rasters, 7 prompt templates), `pytest` 7 passed, `ruff check .` All checks passed, `ruff format --check .` 30 files formatted, `audit_workspace.py` PASS (73 unique colours, 0 unapproved) | Date: `2026-12-31`
+- [x] **PROD-030** — Single-file consolidated AI prompt pack with inline negative/lighting/seed blocks and browser-control handoff guide | Evidence: `an3s-music-design-system/docs/12-ALL-AI-IMAGE-PROMPTS.md` (10 canonical RP prompts + 7 reusable templates, 0 cross-file indirections); manifest `AM-D-006` | Date: `2026-12-31`
 
 ## In Progress / Partial / Unverified
 

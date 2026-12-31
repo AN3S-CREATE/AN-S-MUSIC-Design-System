@@ -65,6 +65,7 @@ REQUIRED_FILES = [
     "docs/09-asset-manifest.md",
     "docs/10-gap-audit.md",
     "docs/11-render-packets.md",
+    "docs/12-ALL-AI-IMAGE-PROMPTS.md",
 ]
 
 ICON_NAMES = [

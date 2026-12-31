@@ -68,6 +68,7 @@
 | AM-D-003 | LoRA caption schema | `CREATED_CODE` | JSON | Trigger token, angle/lighting/wardrobe/expression tags, ratios, examples, consent gate | `tokens/lora-caption-schema.json` |
 | AM-D-004 | 7 AI prompt templates | `CREATED_CODE` | JSON | `[SLOT]` variables, aspect ratios, lighting lock, negative master | `tokens/ai-prompts.json` |
 | AM-D-005 | Render packets | `CREATED_CODE` | Markdown (9 packets) | Execution-ready `[PENDING_RASTER_RENDER]` with seeds and reference slots | `docs/11-render-packets.md` |
+| AM-D-006 | Single-file consolidated prompt pack | `CREATED_CODE` | Markdown (10 canonical + 7 template prompts) | All prompts self-contained with inline negative prompt, lighting lock, seeds and browser-control guidance | `docs/12-ALL-AI-IMAGE-PROMPTS.md` |
 
 ## 5. Documentation, analysis and governance
 

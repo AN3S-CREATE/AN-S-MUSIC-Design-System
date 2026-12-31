@@ -36,7 +36,7 @@ One dark theme. **Pink asks, cyan answers.** Parent tagline verbatim: "Fueling g
 | `svg/badges/` | Explicit badge + 3 human/AI provenance badges |
 | `svg/` | Lockup alignment template, Chaos Gap divider, Strata timeline, concentric vinyl label, key-light diagram, Tier 3 silhouette, 3-Core companion blueprint |
 | `raster/` | 7 deterministic, token-locked procedural PNGs (palette, silhouette, companion, vinyl label, 3000x3000 graphic-block cover, Strata, 6-view geometric blueprint) |
-| `docs/01`–`docs/11` | Positioning, typography, component matrix, motion/lighting, character bible, 5-angle analysis, edge cases, roadmap, asset manifest, gap audit, render packets |
+| `docs/01`–`docs/12` | Positioning, typography, component matrix, motion/lighting, character bible, 5-angle analysis, edge cases, roadmap, asset manifest, gap audit, render packets, single-file prompt pack |
 
 ## Completion state
 
