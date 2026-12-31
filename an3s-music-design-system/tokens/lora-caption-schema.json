@@ -1,0 +1,118 @@
+{
+  "id": "an3sm-lora-caption-schema-1.0.0",
+  "triggerToken": "AN3SM_PERSONA",
+  "commaDelimitedOrder": [
+    "AN3SM_PERSONA",
+    "subject/expression tag",
+    "wardrobe tag",
+    "angle tag",
+    "lighting polarity tag",
+    "tier tag",
+    "background tag",
+    "render quality tag"
+  ],
+  "captionRules": [
+    "One trigger token per caption, always first, never split",
+    "Maximum 12 comma-separated tags per caption",
+    "No markdown, no filenames, no quotation marks inside .txt caption files",
+    "One .txt caption per .png image, identical stem",
+    "Every caption must include either LIGHT_PINK_LEFT_CYAN_RIGHT or LIGHT_NEUTRAL_STUDIO with polarity note",
+    "Every caption must include GLASSES_RECTANGULAR_THIN_DARK and BEARD_TRIMMED_GOATEE",
+    "Never caption a light background, daylight, cheek scar, compass tattoo or hoop earrings"
+  ],
+  "angleTags": {
+    "front": "ANGLE_FRONT_85MM",
+    "three_quarter_left": "ANGLE_3Q_LEFT_85MM",
+    "left_profile": "ANGLE_LEFT_PROFILE_85MM",
+    "back": "ANGLE_BACK_85MM",
+    "right_profile": "ANGLE_RIGHT_PROFILE_85MM",
+    "three_quarter_right": "ANGLE_3Q_RIGHT_85MM",
+    "close_up_head_shoulders": "ANGLE_CLOSE_HEAD_SHOULDERS_85MM",
+    "wide_full_body": "ANGLE_FULL_BODY_85MM"
+  },
+  "lightingPolarityTags": {
+    "canonical": "LIGHT_PINK_LEFT_CYAN_RIGHT",
+    "one_halo": "HALO_SINGLE_PINK_VIOLET_BLUE",
+    "studio_neutral": "LIGHT_NEUTRAL_5000K_SOFTKEY_PINK_LEFT_CYAN_RIGHT_RIM",
+    "acoustic": "LIGHT_ACOUSTIC_REDUCED_NEON_5000K_KEY",
+    "executive": "LIGHT_EXECUTIVE_BALANCED_HALO_50PCT",
+    "glasses_glint": "GLASSES_OUTER_RIM_GLINT_ONLY_EYES_VISIBLE"
+  },
+  "wardrobeTags": {
+    "WD-01": "WARDROBE_WD01_STAGE_ARCHITECTURAL_JACKET",
+    "WD-02": "WARDROBE_WD02_STUDIO_UTILITY_OVERSHIRT",
+    "WD-03": "WARDROBE_WD03_STREET_TRENCH_BOMBER",
+    "WD-04": "WARDROBE_WD04_ACOUSTIC_KNIT",
+    "WD-05": "WARDROBE_WD05_EXECUTIVE_NAVY_BLAZER"
+  },
+  "expressionTags": {
+    "EX-01": "EXPR_NEUTRAL_AUTHORITY",
+    "EX-02": "EXPR_STUDIO_FOCUS",
+    "EX-03": "EXPR_MID_VERSE",
+    "EX-04": "EXPR_CHORUS_INTENSITY",
+    "EX-05": "EXPR_PRE_DROP_CALM",
+    "EX-06": "EXPR_CROWD_DROP_RELEASE",
+    "EX-07": "EXPR_ACOUSTIC_VULNERABILITY",
+    "EX-08": "EXPR_WHISPER_INTIMATE",
+    "EX-09": "EXPR_UNFILTERED_LAUGH_BTS_ONLY",
+    "EX-10": "EXPR_GLASSES_GLINT_MAX_10PCT",
+    "EX-11": "EXPR_CHAOS_GLITCH_DROP_ONLY",
+    "EX-12": "EXPR_MENTOR_KEYNOTE_BRIDGE"
+  },
+  "tierTags": {
+    "TIER_1": "TIER1_PHOTOREAL_DIGITAL_TWIN",
+    "TIER_2": "TIER2_SEMI_REAL_NEON_GRAPHIC",
+    "TIER_3": "TIER3_FLAT_ICONIC_SILHOUETTE"
+  },
+  "backgroundTags": {
+    "deep_space": "BG_DEEP_SPACE_STARFIELD",
+    "gradient_space": "BG_GRADIENT_SPACE_NEBULA_LOWER_LEFT",
+    "stage": "BG_STAGE_WALL_DEEP_SPACE_BOOKEH",
+    "studio": "BG_DEEP_SPACE_CLEAN"
+  },
+  "directoryStructure": {
+    "root": "datasets/an3sm-persona/v1/",
+    "subfolders": [
+      "00_anchor/RP-01_hero_portrait.png + .txt",
+      "01_turnaround/front|3q_left|left_profile|back|right_profile|3q_right (each .png + .txt)",
+      "02_expressions/EX-01..EX-12 (each .png + .txt)",
+      "03_wardrobe/WD-01..WD-05 (each .png + .txt)",
+      "04_props/PR-01..PR-06 (each .png + .txt)",
+      "05_negatives/ (hard-negative reference batch, excluded from training)",
+      "captions.json (index of all image to caption pairs with seed and reference weight)"
+    ]
+  },
+  "resolutionAndAngleRatios": {
+    "minResolution": "1024x1024",
+    "heroResolution": "3000x3000",
+    "turnaroundAspect": "16:9",
+    "expressionGridAspect": "16:9",
+    "ratioByAngle": {
+      "ANGLE_FRONT_85MM": 0.2,
+      "ANGLE_3Q_LEFT_85MM": 0.15,
+      "ANGLE_3Q_RIGHT_85MM": 0.15,
+      "ANGLE_LEFT_PROFILE_85MM": 0.1,
+      "ANGLE_RIGHT_PROFILE_85MM": 0.1,
+      "ANGLE_BACK_85MM": 0.1,
+      "ANGLE_CLOSE_HEAD_SHOULDERS_85MM": 0.12,
+      "ANGLE_FULL_BODY_85MM": 0.08
+    },
+    "polarityBalance": "50 percent canonical pink-left/cyan-right, 50 percent studio-neutral key with same pink-left/cyan-right rim; zero reversed-polarity training images",
+    "dedupRule": "Exact perceptual hash deduplication plus manual review of glasses, beard and polarity before training"
+  },
+  "trainingConfig": {
+    "baseModelClass": "SDXL / Flux-class or equivalent diffusion transformer",
+    "triggerToken": "AN3SM_PERSONA",
+    "recommendedNetwork": "LoRA rank 16-32, alpha 32, learning rate 1e-4, 1200-1800 steps at 1024x1024",
+    "anchorReferenceWeight": 0.75,
+    "seedStrategy": "Fixed base seed 3003 per angle group; log seed in captions.json; never vary seed inside a matched turnaround set",
+    "holdout": "10 percent of images held out by angle, never random, to test glasses and beard continuity",
+    "consentGate": "Digital-twin likeness consent and AI training opt-in documented before any training run; guest likenesses excluded by default"
+  },
+  "captionTxtExamples": [
+    "AN3SM_PERSONA, EXPR_NEUTRAL_AUTHORITY, WARDROBE_WD01_STAGE_ARCHITECTURAL_JACKET, GLASSES_RECTANGULAR_THIN_DARK, BEARD_TRIMMED_GOATEE, ANGLE_3Q_LEFT_85MM, LIGHT_PINK_LEFT_CYAN_RIGHT, HALO_SINGLE_PINK_VIOLET_BLUE, BG_GRADIENT_SPACE_NEBULA_LOWER_LEFT, TIER1_PHOTOREAL_DIGITAL_TWIN",
+    "AN3SM_PERSONA, EXPR_STUDIO_FOCUS, WARDROBE_WD02_STUDIO_UTILITY_OVERSHIRT, GLASSES_RECTANGULAR_THIN_DARK, BEARD_TRIMMED_GOATEE, ANGLE_CLOSE_HEAD_SHOULDERS_85MM, LIGHT_NEUTRAL_5000K_SOFTKEY_PINK_LEFT_CYAN_RIGHT_RIM, BG_DEEP_SPACE_CLEAN, TIER1_PHOTOREAL_DIGITAL_TWIN",
+    "AN3SM_PERSONA, EXPR_MENTOR_KEYNOTE_BRIDGE, WARDROBE_WD05_EXECUTIVE_NAVY_BLAZER, GLASSES_RECTANGULAR_THIN_DARK, BEARD_TRIMMED_GOATEE, ANGLE_FRONT_85MM, LIGHT_EXECUTIVE_BALANCED_HALO_50PCT, BG_DEEP_SPACE_CLEAN, TIER1_PHOTOREAL_DIGITAL_TWIN"
+  ],
+  "negativePromptMaster": "light theme, white background, light gray studio, daylight, sunset, warm amber wash, neon face paint, violet text, pink and cyan swapped sides, wrong polarity, missing eyeglasses, round eyeglasses, oversized glasses, opaque white lens reflection, full bushy beard, clean shaven, cheek scar, compass rose chest tattoo, hoop earrings, hospital gown, oxygen cannula, extra fingers, extra hands, fused fingers, melting microphone, distorted synth keys, cartoon eyes, mascot, emoji, exclamation mark, drop shadow, double halo, angel wings, religious iconography, illegible eyes, anime cel shading, lowercase AN3S, ANES, An3s, A.N.3.S"
+}

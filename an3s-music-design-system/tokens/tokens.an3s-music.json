@@ -1,0 +1,835 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "name": "AN3S-Music",
+  "version": "1.0.0",
+  "extends": {
+    "parent": "an3s-design-system@7d2a913",
+    "mode": "additive"
+  },
+  "parent": {
+    "name": "AN3S",
+    "version": 1,
+    "color": {
+      "themes": [
+        {
+          "id": "night",
+          "name": "Neon Night"
+        }
+      ],
+      "tokens": [
+        {
+          "name": "void",
+          "value": "#000000",
+          "usage": "The outer black of the key visual: poster and slide bleeds, the far end of `gradient-space`, the base under `Starfield`. Every ink and glow reads on it."
+        },
+        {
+          "name": "deep-space",
+          "value": "#03041d",
+          "usage": "Page ground for every screen, slide, social tile and document, and the fill of panel tab labels. All inks, glows, `pink`, `blue` and `cyan` read on it as text."
+        },
+        {
+          "name": "panel",
+          "value": "#080a24",
+          "usage": "Fill of `Panel` and any surface raised off `deep-space`. The neon edge, not the fill, is what sets a panel apart, so keep the step this small."
+        },
+        {
+          "name": "nebula",
+          "value": "#250533",
+          "usage": "Purple haze in backgrounds (`gradient-space`, `Starfield`). Text on it: `ink`, `ink-soft`, `ink-muted` and the glows only; no `violet` or `blue` marks here."
+        },
+        {
+          "name": "line",
+          "value": "#d0ccd852",
+          "usage": "Hairline dividers between service tiles and rows inside panels. Decorative only (2.1:1 on `deep-space`): never the sole edge of a control."
+        },
+        {
+          "name": "line-strong",
+          "value": "#b2b1b68c",
+          "usage": "Edges that alone mark a control: input, select and checkbox borders (3.4:1 on `deep-space` and `panel`). Decorative dividers stay `line`."
+        },
+        {
+          "name": "ink",
+          "value": "#ffffff",
+          "usage": "Names, headlines, panel tab labels and button labels on `deep-space`, `panel`, `void` and `nebula` (18:1 or better)."
+        },
+        {
+          "name": "ink-soft",
+          "value": "#e3e5e5",
+          "usage": "Body copy and service labels on `deep-space` and `panel` (15:1 or better); softer than `ink` for anything longer than a line."
+        },
+        {
+          "name": "ink-muted",
+          "value": "#b2b1b6",
+          "usage": "Secondary lines (\"INTELLIGENT BUSINESSES\", \"EST. 2003\"), captions and metadata on `deep-space` and `panel` (9:1 or better)."
+        },
+        {
+          "name": "pink",
+          "value": "#fb49b6",
+          "usage": "Neon Pink, the lead pole (the \"3\" of the wordmark, strategy, the human side): panel edges, icon primaries, the first stop of `gradient-neon`. Text on `deep-space` and `panel` (6.2:1 or better)."
+        },
+        {
+          "name": "violet",
+          "value": "#9020ca",
+          "usage": "Neon Violet, only ever between pink and blue: gradient midpoints, the halo ring, nebula light. Strokes and marks on `deep-space` and `panel` (3.0:1 or better); never text."
+        },
+        {
+          "name": "blue",
+          "value": "#2476f0",
+          "usage": "Electric Blue: the Core Work panel edge, smoke and the right side of the halo; the last stop of `gradient-neon`. Text on `deep-space` and `panel` only (4.5:1 or better)."
+        },
+        {
+          "name": "cyan",
+          "value": "#48e1fd",
+          "usage": "Neon Cyan, the tech pole (the \"S\" of the wordmark): icon details, circuit traces, focus. Text on every ground (11.7:1 or better)."
+        },
+        {
+          "name": "pink-glow",
+          "value": "#f589d7",
+          "usage": "Pink as light-emitting type: highlighted words (\"STRATEGIC\") and the first stop of `gradient-glow`, on `deep-space`, `panel` and `nebula` (8.2:1 or better)."
+        },
+        {
+          "name": "violet-glow",
+          "value": "#d395f0",
+          "usage": "Middle stop of `gradient-glow` and violet highlighted words, on `deep-space`, `panel` and `nebula` (8.1:1 or better)."
+        },
+        {
+          "name": "cyan-glow",
+          "value": "#85f5fd",
+          "usage": "Cyan as light-emitting type: highlighted words (\"GROWTH ADVISOR\") and the last stop of `gradient-glow`, on `deep-space`, `panel` and `nebula` (14:1 or better)."
+        },
+        {
+          "name": "on-glow",
+          "value": "{deep-space}",
+          "usage": "Label and icon colour on a glow fill: the `Button` glow variant and anything filled with `gradient-glow` (8.9:1 or better on `pink-glow`, `violet-glow` and `cyan-glow`)."
+        },
+        {
+          "name": "link",
+          "value": "{cyan-glow}",
+          "usage": "Links in running text, always underlined, on `deep-space` and `panel`."
+        },
+        {
+          "name": "focus",
+          "value": "{cyan}",
+          "usage": "Keyboard focus colour, drawn by the `focus-ring` shadow; 12:1 or better on `deep-space` and `panel`."
+        },
+        {
+          "name": "danger",
+          "value": "#f2564a",
+          "usage": "Errors, failed states and destructive actions: text and icons on `deep-space` and `panel` (5.7:1 or better), tints behind danger text at 20% at most, fills under an `on-danger` label. Always with a word or icon: it sits close to `pink` in lightness."
+        },
+        {
+          "name": "on-danger",
+          "value": "{deep-space}",
+          "usage": "Label and icon colour on a `danger` fill (5.9:1)."
+        },
+        {
+          "name": "success",
+          "value": "#8af5b6",
+          "usage": "Confirmations and completed states: text and icons on `deep-space` and `panel` (14:1 or better), tints behind them, fills under an `on-success` label. Always with a word or icon."
+        },
+        {
+          "name": "on-success",
+          "value": "{deep-space}",
+          "usage": "Label and icon colour on a `success` fill (15:1)."
+        }
+      ]
+    },
+    "type": {
+      "fonts": [],
+      "families": {
+        "sans": "\"Montserrat\", \"Segoe UI\", system-ui, sans-serif",
+        "mono": "ui-monospace, \"Cascadia Code\", \"SF Mono\", Menlo, Consolas, monospace"
+      },
+      "groups": [
+        {
+          "name": "Display",
+          "family": "sans",
+          "note": "Montserrat set in capitals with air between the letters. The brand's move is contrast: Light (300) against ExtraBold (800), and tracking that widens as the text gets smaller.",
+          "styles": [
+            {
+              "name": "name-light",
+              "fontSize": "56px",
+              "lineHeight": "60px",
+              "fontWeight": 300,
+              "letterSpacing": "0.04em",
+              "sample": "ANDRIES",
+              "usage": "First line of a name lockup, or the quiet half of a two-line statement. Uppercase, `ink`; always paired with `name-bold` beneath it."
+            },
+            {
+              "name": "name-bold",
+              "fontSize": "56px",
+              "lineHeight": "60px",
+              "fontWeight": 800,
+              "letterSpacing": "0.02em",
+              "sample": "LIEBENBERG",
+              "usage": "Second line of a name lockup, or the one loud word of a slide. Uppercase, `ink`; two words at most."
+            },
+            {
+              "name": "tagline",
+              "fontSize": "20px",
+              "lineHeight": "28px",
+              "fontWeight": 600,
+              "letterSpacing": "0.32em",
+              "sample": "FUELING GROWTH AT THE INTERSECTION OF",
+              "usage": "The brand lines at the top and foot of a composition, filled with `gradient-glow` through `GradientText`. Uppercase, one line, nothing else on it."
+            },
+            {
+              "name": "statement",
+              "fontSize": "24px",
+              "lineHeight": "34px",
+              "fontWeight": 400,
+              "letterSpacing": "0.14em",
+              "sample": "STRATEGIC DEVELOPMENT & GROWTH ADVISOR",
+              "usage": "Descriptor lines under a name or the wordmark. Uppercase `ink`; the two or three words that matter go to 800 in `pink-glow` or `cyan-glow` through `Highlight`."
+            },
+            {
+              "name": "label",
+              "fontSize": "15px",
+              "lineHeight": "20px",
+              "fontWeight": 600,
+              "letterSpacing": "0.22em",
+              "sample": "CORE WORK",
+              "usage": "Panel tab labels and section kickers. Uppercase, `ink`."
+            },
+            {
+              "name": "eyebrow",
+              "fontSize": "13px",
+              "lineHeight": "16px",
+              "fontWeight": 500,
+              "letterSpacing": "0.24em",
+              "sample": "EST. 2003",
+              "usage": "Small uppercase markers set between neon rules (`Eyebrow`). `ink-muted`."
+            },
+            {
+              "name": "service",
+              "fontSize": "14px",
+              "lineHeight": "18px",
+              "fontWeight": 500,
+              "letterSpacing": "0.03em",
+              "sample": "AI SYSTEMS & AUTOMATION",
+              "usage": "Service tile labels under an icon and award names: uppercase, two lines at most, `ink-soft`."
+            },
+            {
+              "name": "action",
+              "fontSize": "14px",
+              "lineHeight": "20px",
+              "fontWeight": 700,
+              "letterSpacing": "0.16em",
+              "sample": "BOOK A STRATEGY SESSION",
+              "usage": "Button labels. Uppercase, verb first."
+            }
+          ]
+        },
+        {
+          "name": "Text",
+          "family": "sans",
+          "note": "Sentence case for anything longer than a line.",
+          "styles": [
+            {
+              "name": "heading",
+              "fontSize": "28px",
+              "lineHeight": "36px",
+              "fontWeight": 700,
+              "letterSpacing": "0.01em",
+              "sample": "Growth at the intersection of strategy and tech",
+              "usage": "Section headings in documents, web pages and dense slides. Sentence case, `ink`."
+            },
+            {
+              "name": "body",
+              "fontSize": "16px",
+              "lineHeight": "26px",
+              "fontWeight": 400,
+              "sample": "Strategic development and growth advice for intelligent businesses, since 2003.",
+              "usage": "Running text in `ink-soft` on `deep-space` or `panel`, kept to the `measure` width."
+            },
+            {
+              "name": "caption",
+              "fontSize": "13px",
+              "lineHeight": "18px",
+              "fontWeight": 500,
+              "letterSpacing": "0.02em",
+              "sample": "YE Awards 2019 · Young Entrepreneur of the Year",
+              "usage": "Metadata, figure notes, award details and footers in `ink-muted`."
+            }
+          ]
+        },
+        {
+          "name": "Code",
+          "family": "mono",
+          "styles": [
+            {
+              "name": "code",
+              "fontSize": "14px",
+              "lineHeight": "22px",
+              "fontWeight": 400,
+              "sample": "agent.run({ goal: \"qualify inbound leads\" })",
+              "usage": "Code and data in material about AI systems; `cyan-glow` or `ink-soft` on `panel`."
+            }
+          ]
+        }
+      ]
+    },
+    "spacing": {
+      "note": "4px base. Panels breathe: 24px inside, 12px between side-by-side panels, 16px between tiles.",
+      "tokens": [
+        {
+          "name": "space-1",
+          "value": "4px",
+          "usage": "Tab label top and bottom padding; the gap between an award mark and its detail line."
+        },
+        {
+          "name": "space-2",
+          "value": "8px",
+          "usage": "Gap between a button icon and its label."
+        },
+        {
+          "name": "space-3",
+          "value": "12px",
+          "usage": "Icon-to-label gap in a service tile; gap between side-by-side panels; rule-to-text gap in an `Eyebrow`."
+        },
+        {
+          "name": "space-4",
+          "value": "16px",
+          "usage": "Service tile padding; inset of the vertical hairlines from a tile's top and bottom."
+        },
+        {
+          "name": "space-5",
+          "value": "24px",
+          "usage": "Panel inner padding and button side padding; tab label side padding."
+        },
+        {
+          "name": "space-6",
+          "value": "32px",
+          "usage": "Between groups inside a composition: name lockup to wordmark to descriptor; panel top padding under a tab."
+        },
+        {
+          "name": "space-7",
+          "value": "48px",
+          "usage": "Section spacing on web pages; slide margins at 1280px wide."
+        },
+        {
+          "name": "space-8",
+          "value": "72px",
+          "usage": "Outer margin of posters, hero slides and social tiles."
+        }
+      ]
+    },
+    "radius": {
+      "note": "Rounded, never soft: panels at 18px, tabs and buttons at 10px, full circles only for the halo, nodes and portraits.",
+      "tokens": [
+        {
+          "name": "radius-sm",
+          "value": "6px",
+          "usage": "Code blocks and small chips."
+        },
+        {
+          "name": "radius-md",
+          "value": "10px",
+          "usage": "Panel tab labels and buttons."
+        },
+        {
+          "name": "radius-lg",
+          "value": "18px",
+          "usage": "Panels (AWARDS, CORE WORK) and image frames; measured from the key visual."
+        },
+        {
+          "name": "radius-full",
+          "value": "9999px",
+          "usage": "The halo ring, circuit nodes and round portraits."
+        }
+      ]
+    },
+    "shadow": {
+      "note": "Depth comes from light, not from shadow: every elevation is a glow in a brand hue.",
+      "tokens": [
+        {
+          "name": "glow-pink",
+          "value": "0 0 14px #fb49b659, 0 0 40px #fb49b626",
+          "usage": "Bloom around pink-led elements: the Awards panel, the glow button."
+        },
+        {
+          "name": "glow-blue",
+          "value": "0 0 14px #2476f066, 0 0 40px #2476f02e",
+          "usage": "Bloom around blue-led elements: the Core Work panel."
+        },
+        {
+          "name": "glow-cyan",
+          "value": "0 0 12px #48e1fd66, 0 0 32px #48e1fd26",
+          "usage": "Hover and active light on interactive elements."
+        },
+        {
+          "name": "focus-ring",
+          "value": "0 0 0 2px #03041d, 0 0 0 4px #48e1fd",
+          "usage": "Keyboard focus: a 2px `deep-space` gap, then 2px of `focus` (box-shadow, so it follows the radius). The two hexes are `deep-space` and `cyan`; change them together."
+        }
+      ]
+    },
+    "gradient": {
+      "note": "Light always travels pink to cyan, left to right, the order of the wordmark.",
+      "tokens": [
+        {
+          "name": "gradient-glow",
+          "value": "linear-gradient(90deg, #f589d7 0%, #d395f0 50%, #85f5fd 100%)",
+          "usage": "Type filled with light: the brand taglines (`GradientText`) and the glow button fill. Stops are `pink-glow`, `violet-glow`, `cyan-glow`."
+        },
+        {
+          "name": "gradient-neon",
+          "value": "linear-gradient(90deg, #fb49b6 0%, #9020ca 50%, #2476f0 100%)",
+          "usage": "Edges, rules and strokes that carry the brand's light: panel borders, the outline button, horizon lines. Stops are `pink`, `violet`, `blue`."
+        },
+        {
+          "name": "gradient-space",
+          "value": "radial-gradient(120% 90% at 15% 110%, #250533 0%, #03041d 55%, #000000 100%)",
+          "usage": "Flat full-bleed background for posters, hero slides and social tiles when `Starfield` can't run: `nebula` haze rising from the lower left into `void`."
+        }
+      ]
+    },
+    "size": {
+      "note": "Fixed sizes components share. Includes the default social portrait tile (1080×1350, 4:5), approved 2026-10-19 with Chaos Gap.",
+      "tokens": [
+        {
+          "name": "control",
+          "value": "44px",
+          "usage": "Button height; also the minimum hit area for anything clickable."
+        },
+        {
+          "name": "icon-tile",
+          "value": "48px",
+          "usage": "Service icons in tiles and grids."
+        },
+        {
+          "name": "icon-inline",
+          "value": "20px",
+          "usage": "Icons beside text or inside buttons, drawn without glow."
+        },
+        {
+          "name": "measure",
+          "value": "68ch",
+          "usage": "Maximum line length for `body` text."
+        },
+        {
+          "name": "social-portrait",
+          "value": "1080px",
+          "usage": "Width of the default social tile (Instagram 4:5 and matching feeds). Height is social-portrait-h. Approved 2026-10-19 with Chaos Gap."
+        },
+        {
+          "name": "social-portrait-h",
+          "value": "1350px",
+          "usage": "Height of the default social tile (4:5). Pair with social-portrait."
+        }
+      ]
+    },
+    "motion": {
+      "note": "Light first, travel last (Motion v1, approved by Andries 2026-10-18). Four durations, one stagger and two curves; anything else is cut. Everything is still under prefers-reduced-motion.",
+      "tokens": [
+        {
+          "name": "motion-fast",
+          "value": "120ms",
+          "usage": "Hover colour changes and button press."
+        },
+        {
+          "name": "motion-base",
+          "value": "240ms",
+          "usage": "Edge glow, row fade, header hairline."
+        },
+        {
+          "name": "motion-slow",
+          "value": "420ms",
+          "usage": "Reveals, panel open and close, nav indicator glide."
+        },
+        {
+          "name": "motion-breath",
+          "value": "4000ms",
+          "usage": "Halo and loader breathing."
+        },
+        {
+          "name": "motion-stagger",
+          "value": "60ms",
+          "usage": "Delay per child in a revealing section; at most 8 children (6 on mobile)."
+        },
+        {
+          "name": "ease-enter",
+          "value": "cubic-bezier(.2,.7,.2,1)",
+          "usage": "Entrances: reveals, page light-up, price resolve."
+        },
+        {
+          "name": "ease-in-out",
+          "value": "cubic-bezier(.65,0,.35,1)",
+          "usage": "Exits, panel open and close, breathing."
+        },
+        {
+          "name": "parallax-starfield",
+          "value": "0.04",
+          "usage": "Scroll factor for the starfield layer only; desktop (min-width 1024px, fine pointer); never hero media or content; off under reduced motion."
+        }
+      ]
+    }
+  },
+  "music": {
+    "audio": {
+      "sub-bass": {
+        "$type": "color",
+        "$value": "#fb49b6",
+        "$description": "20-120 Hz lead low end; pink asks."
+      },
+      "mid-harmonic": {
+        "$type": "color",
+        "$value": "#9020ca",
+        "$description": "Harmony and reverb bridge only; never text."
+      },
+      "treble": {
+        "$type": "color",
+        "$value": "#48e1fd",
+        "$description": "6 kHz plus transient detail; cyan answers."
+      },
+      "played-wave": {
+        "$type": "color",
+        "$value": "#fb49b6",
+        "$description": "Elapsed portion of the waveform scrubber."
+      },
+      "buffered-wave": {
+        "$type": "color",
+        "$value": "#48e1fd",
+        "$description": "Buffered or unplayed waveform region."
+      },
+      "playhead": {
+        "$type": "color",
+        "$value": "#ffffff",
+        "$description": "Chaos Gap playhead hairline on deep-space."
+      },
+      "peak-clip": {
+        "$type": "color",
+        "$value": "#f2564a",
+        "$description": "Peak or clip warning; always paired with a word or icon."
+      },
+      "mastered": {
+        "$type": "color",
+        "$value": "#8af5b6",
+        "$description": "Mastered and ready state; always paired with a word or icon."
+      },
+      "signal-glow-start": {
+        "$type": "color",
+        "$value": "#f589d7",
+        "$description": "First stop of audio-reactive gradient-glow."
+      },
+      "signal-glow-mid": {
+        "$type": "color",
+        "$value": "#d395f0",
+        "$description": "Midpoint of audio-reactive gradient-glow."
+      },
+      "signal-glow-end": {
+        "$type": "color",
+        "$value": "#85f5fd",
+        "$description": "Last stop of audio-reactive gradient-glow."
+      },
+      "explicit-ground": {
+        "$type": "color",
+        "$value": "#03041d",
+        "$description": "Ground of the custom explicit-content badge."
+      },
+      "explicit-edge": {
+        "$type": "color",
+        "$value": "#fb49b6",
+        "$description": "2px neon edge of the explicit-content badge."
+      },
+      "explicit-ink": {
+        "$type": "color",
+        "$value": "#ffffff",
+        "$description": "Label ink of the explicit-content badge."
+      }
+    },
+    "glow": {
+      "ambient-pink": {
+        "$type": "shadow",
+        "$value": "0 0 14px #fb49b659, 0 0 40px #fb49b626",
+        "$description": "Ambient bloom around pink-led music elements."
+      },
+      "ambient-blue": {
+        "$type": "shadow",
+        "$value": "0 0 14px #2476f066, 0 0 40px #2476f02e",
+        "$description": "Ambient bloom around blue-led music elements."
+      },
+      "focus-cyan": {
+        "$type": "shadow",
+        "$value": "0 0 12px #48e1fd66, 0 0 32px #48e1fd26",
+        "$description": "Active halo, scrubber hover and treble pulse bloom."
+      },
+      "stage-wall": {
+        "$type": "shadow",
+        "$value": "0 0 40px #2476f066, 0 0 96px #2476f02e",
+        "$description": "Large-format LED stage separation glow; never cast as a drop shadow."
+      },
+      "zero-glow": {
+        "$type": "shadow",
+        "$value": "none",
+        "$description": "Mandatory fallback at <120px wordmark width and in print."
+      }
+    },
+    "space": {
+      "space-9": {
+        "$type": "dimension",
+        "$value": "96px",
+        "$description": "Chaos Gap vertical breathing band in 16:9 compositions."
+      },
+      "space-10": {
+        "$type": "dimension",
+        "$value": "144px",
+        "$description": "Outer safe framing for 3000x3000 release artwork."
+      }
+    },
+    "radius": {
+      "radius-wave": {
+        "$type": "dimension",
+        "$value": "9999px",
+        "$description": "Rounded waveform bar caps and halo arcs."
+      },
+      "radius-chip": {
+        "$type": "dimension",
+        "$value": "6px",
+        "$description": "BPM, key and catalog metadata chips."
+      }
+    },
+    "z": {
+      "starfield": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Deep-space ground and pinpoint stars."
+      },
+      "nebula-smoke": {
+        "$type": "number",
+        "$value": 10,
+        "$description": "Purple nebula haze plus pink left smoke and blue right smoke."
+      },
+      "soundwave-circuit": {
+        "$type": "number",
+        "$value": 20,
+        "$description": "Audio-reactive waveform and upper-left cyan circuit traces."
+      },
+      "halo": {
+        "$type": "number",
+        "$value": 30,
+        "$description": "Single pink-to-blue neon halo ring."
+      },
+      "character": {
+        "$type": "number",
+        "$value": 40,
+        "$description": "Tier 1, 2 or 3 character layer."
+      },
+      "hud-panel": {
+        "$type": "number",
+        "$value": 50,
+        "$description": "Raised panels and player HUD."
+      },
+      "notched-tab": {
+        "$type": "number",
+        "$value": 60,
+        "$description": "Notched panel tab labels."
+      },
+      "cta-modal": {
+        "$type": "number",
+        "$value": 70,
+        "$description": "Chaos Gap pre-save and ticket CTA."
+      },
+      "focus": {
+        "$type": "number",
+        "$value": 80,
+        "$description": "Keyboard focus ring."
+      }
+    },
+    "safeArea": {
+      "release-master": {
+        "$type": "string",
+        "$value": "3000x3000",
+        "$description": "1:1 flagship release artwork master; legible at 64x64."
+      },
+      "dsp-thumbnail-min": {
+        "$type": "string",
+        "$value": "64x64",
+        "$description": "Minimum DSP legibility test target."
+      },
+      "canvas-vertical": {
+        "$type": "string",
+        "$value": "1080x1920",
+        "$description": "9:16 Spotify Canvas and vertical stage loop."
+      },
+      "canvas-center-clear": {
+        "$type": "string",
+        "$value": "720x960",
+        "$description": "Center zone kept clear of player chrome overlays."
+      },
+      "youtube-thumbnail": {
+        "$type": "string",
+        "$value": "1280x720",
+        "$description": "16:9 YouTube thumbnail."
+      },
+      "youtube-banner": {
+        "$type": "string",
+        "$value": "2560x1440",
+        "$description": "YouTube channel banner canvas."
+      },
+      "youtube-mobile-safe": {
+        "$type": "string",
+        "$value": "1546x423",
+        "$description": "Centered mobile crop safe zone inside the banner."
+      },
+      "spotify-artist-header": {
+        "$type": "string",
+        "$value": "2660x1140",
+        "$description": "Spotify artist header canvas."
+      },
+      "og-card": {
+        "$type": "string",
+        "$value": "1200x630",
+        "$description": "Link preview and Open Graph card."
+      },
+      "social-portrait": {
+        "$type": "string",
+        "$value": "1080x1350",
+        "$description": "Inherited 4:5 social portrait tile."
+      },
+      "vinyl-label-diameter": {
+        "$type": "dimension",
+        "$value": "100mm",
+        "$description": "12-inch vinyl center label diameter; spindle hole 7.24mm."
+      },
+      "vinyl-spindle-safe": {
+        "$type": "dimension",
+        "$value": "12mm",
+        "$description": "Radius kept free of type and marks around the spindle hole."
+      },
+      "album-title-inset": {
+        "$type": "dimension",
+        "$value": "72px",
+        "$description": "Minimum inset of release title from artwork edges."
+      }
+    },
+    "noise": {
+      "film-grain-min": {
+        "$type": "number",
+        "$value": 0.02,
+        "$description": "Minimum monochrome dither over deep-space gradients."
+      },
+      "film-grain-target": {
+        "$type": "number",
+        "$value": 0.025,
+        "$description": "Target 2.5 percent anti-banding film grain."
+      },
+      "film-grain-max": {
+        "$type": "number",
+        "$value": 0.03,
+        "$description": "Maximum grain before texture competes with the starfield."
+      },
+      "film-grain-technique": {
+        "$type": "string",
+        "$value": "SVG feTurbulence fractalNoise monochrome overlay at 0.025 opacity",
+        "$description": "Required over deep-space and nebula gradients exported to H.264, JPEG or WebP."
+      }
+    },
+    "print": {
+      "cmyk-deep-space": {
+        "$type": "string",
+        "$value": "C100 M85 Y60 K65",
+        "$description": "Nearest uncoated CMYK approximation of deep-space; use rich black only."
+      },
+      "pantone-pink": {
+        "$type": "string",
+        "$value": "Pantone 219 C",
+        "$description": "Nearest coated spot approximation of pink for vinyl labels and apparel."
+      },
+      "pantone-cyan": {
+        "$type": "string",
+        "$value": "Pantone 306 C",
+        "$description": "Nearest coated spot approximation of cyan for neon outlines."
+      },
+      "spot-uv": {
+        "$type": "string",
+        "$value": "Spot UV over pink and cyan neon strokes",
+        "$description": "Physical sleeve treatment that restores energy on uncoated stock."
+      },
+      "metallic-foil": {
+        "$type": "string",
+        "$value": "Cool silver foil for circuit traces",
+        "$description": "Vinyl gatefold, poster and booklet treatment."
+      },
+      "reflective-ink": {
+        "$type": "string",
+        "$value": "Reflective ink for outer halo arc",
+        "$description": "Stage poster and merch treatment under club lighting."
+      },
+      "black-cotton-underbase": {
+        "$type": "string",
+        "$value": "White underbase before neon screen print",
+        "$description": "Required so pink and cyan do not sink into black cotton."
+      }
+    },
+    "motion": {
+      "beat-pulse": {
+        "$type": "string",
+        "$value": "60000 / bpm / 4",
+        "$description": "1/4-beat halo pulse period derived at runtime from track BPM."
+      },
+      "bar-breath": {
+        "$type": "string",
+        "$value": "4 * 60000 / bpm",
+        "$description": "1-bar nebula and smoke breathing period."
+      },
+      "flash-hz-ceiling": {
+        "$type": "number",
+        "$value": 2,
+        "$description": "Hard ceiling below 3 Hz for WCAG 2.3.1 photosensitivity compliance."
+      },
+      "ease-drop": {
+        "$type": "cubicBezier",
+        "$value": "cubic-bezier(.2,.7,.2,1)",
+        "$description": "Beat-drop reveal and Chaos Gap flash decay."
+      },
+      "ease-halo": {
+        "$type": "cubicBezier",
+        "$value": "cubic-bezier(.65,0,.35,1)",
+        "$description": "Halo breathing and orbit arc."
+      },
+      "parallax-starfield": {
+        "$type": "number",
+        "$value": 0.04,
+        "$description": "Inherited starfield scroll factor; desktop fine pointer only."
+      }
+    },
+    "typography": {
+      "tabular-numeric": {
+        "$type": "string",
+        "$value": "tabular-nums",
+        "$description": "Required for BPM, duration, catalog IDs, chart positions and timestamps."
+      },
+      "track-title": {
+        "$type": "string",
+        "$value": "28px / 36px / 700 / 0.01em",
+        "$description": "Montserrat heading style applied to release titles."
+      },
+      "artist-credit": {
+        "$type": "string",
+        "$value": "14px / 18px / 500 / 0.03em",
+        "$description": "Uppercase service style for feat. and & credits."
+      },
+      "metadata-chip": {
+        "$type": "string",
+        "$value": "13px / 16px / 500 / 0.24em",
+        "$description": "Eyebrow style for key, BPM and catalog chips."
+      },
+      "liner-note": {
+        "$type": "string",
+        "$value": "16px / 26px / 400",
+        "$description": "Body style for liner notes and release blurbs."
+      },
+      "lyric-sheet": {
+        "$type": "string",
+        "$value": "16px / 26px / 400 Montserrat Latin Extended",
+        "$description": "Bilingual English and Afrikaans lyric sheets; verify diacritics."
+      },
+      "code-stems": {
+        "$type": "string",
+        "$value": "14px / 22px / 400 Cascadia Code",
+        "$description": "Stems, AI-production breakdown and DSP metadata tables."
+      }
+    }
+  }
+}

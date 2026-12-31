@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Graphic-block concentric vinyl center label">
+  <title>Concentric Graphic-Block Vinyl Label — 12-inch</title>
+  <desc>Concentric halo arcs over deep-space label, 100mm label diameter, 7.24mm spindle hole, 12mm spindle-hole safe zone, locked parent wordmark slot.</desc>
+  <defs>
+    <linearGradient id="vl-neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb49b6"/><stop offset="50%" stop-color="#9020ca"/><stop offset="100%" stop-color="#2476f0"/>
+    </linearGradient>
+    <linearGradient id="vl-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f589d7"/><stop offset="50%" stop-color="#d395f0"/><stop offset="100%" stop-color="#85f5fd"/>
+    </linearGradient>
+    <style>
+      .eyebrow { font-family: "Montserrat", "Segoe UI", sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.24em; fill: #b2b1b6; }
+      .note { font-family: "Cascadia Code", ui-monospace, monospace; font-size: 10px; fill: #b2b1b6; }
+    </style>
+  </defs>
+  <rect width="800" height="800" fill="#03041d"/>
+  <!-- 12-inch vinyl disc and concentric graphic-block halo arcs -->
+  <circle cx="400" cy="400" r="380" fill="#000000" stroke="url(#vl-neon)" stroke-width="2"/>
+  <circle cx="400" cy="400" r="372" fill="none" stroke="#fb49b6" stroke-width="2" opacity="0.85"/>
+  <circle cx="400" cy="400" r="358" fill="none" stroke="#9020ca" stroke-width="2" opacity="0.85"/>
+  <circle cx="400" cy="400" r="342" fill="none" stroke="#2476f0" stroke-width="2" opacity="0.85"/>
+  <circle cx="400" cy="400" r="322" fill="none" stroke="#48e1fd" stroke-width="2" opacity="0.85"/>
+  <!-- Graphic blocks: pink vertical left, cyan square right, violet pill bridge over blue block -->
+  <rect x="170" y="330" width="36" height="140" rx="18" fill="#fb49b6"/>
+  <rect x="560" y="330" width="88" height="88" rx="4" fill="#2476f0"/>
+  <rect x="520" y="378" width="60" height="24" rx="12" fill="#9020ca"/>
+  <path d="M604 374 A30 30 0 0 1 604 426 M614 362 A42 42 0 0 1 614 438" fill="none" stroke="#000000" stroke-width="4"/>
+  <!-- 100mm center label (radius 126.7px at this scale) -->
+  <circle cx="400" cy="400" r="127" fill="#03041d" stroke="url(#vl-neon)" stroke-width="2"/>
+  <circle cx="400" cy="400" r="30.4" fill="none" stroke="#d0ccd852" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- Locked parent flat wordmark slot: 120px wide = flat variant threshold -->
+  <rect x="340" y="316" width="120" height="39" fill="none" stroke="#b2b1b68c" stroke-width="1" stroke-dasharray="4 4"/>
+  <image href="../../assets/brand/Logos/an3s-wordmark-flat.svg" x="340" y="316" width="120" height="39" preserveAspectRatio="xMidYMid meet" role="img" aria-label="AN3S locked flat parent wordmark"/>
+  <text x="400" y="382" text-anchor="middle" class="eyebrow" fill="#85f5fd">MUSIC</text>
+  <text x="400" y="464" text-anchor="middle" class="eyebrow">SIDE A / 33 1/3 RPM</text>
+  <text x="400" y="484" text-anchor="middle" class="note">AN3SM-001</text>
+  <!-- 7.24mm spindle hole -->
+  <circle cx="400" cy="400" r="9.17" fill="#000000" stroke="#b2b1b68c" stroke-width="1"/>
+</svg>

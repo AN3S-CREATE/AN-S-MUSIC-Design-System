@@ -133,4 +133,14 @@ uv.lock                Deterministic dependency lockfile
 ## Brand-lock and safety
 
 All visual work is governed by `.an3s/brand-lock.md` (source commit `7d2a913`, branch `main`). Do not invent colours, fonts, logos, or AI brand imagery. No secrets or credentials are in scope.
->>>>>>> design-system-package
+
+## AN3S-Music Design System & Persona Bible (additive package)
+
+`an3s-music-design-system/` is the additive AN3S-Music sub-brand extension built on the verified parent Neon Night tokens. It contains W3C design tokens, production CSS, a Tailwind preset, 16 two-tone music icon SVGs, explicit and AI-disclosure badges, Strata/Chaos Gap/vinyl/lighting vectors, a working HTML/CSS music UI prototype, 7 token-locked procedural rasters, the machine-readable character bible, a LoRA captioning kit, 7 copy-paste AI prompt templates, and 9 execution-ready `[PENDING_RASTER_RENDER]` packets for photoreal assets.
+
+```powershell
+.\.venv\Scripts\python.exe an3s-music-design-system\scripts\verify_deliverables.py
+```
+
+Start at `an3s-music-design-system/README.md`; full inventory in `an3s-music-design-system/docs/09-asset-manifest.md`.
+

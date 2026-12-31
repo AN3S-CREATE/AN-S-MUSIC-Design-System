@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 32" width="224" height="32" role="img" aria-label="Hybrid AI-Assisted disclosure badge">
+  <title>HYBRID / AI-ASSISTED — AN3S-Music provenance badge</title>
+  <rect x="1" y="1" width="222" height="30" rx="6" fill="#03041d" stroke="#b2b1b68c" stroke-width="1"/>
+  <path d="M10 22 V10 M16 22 V14" fill="none" stroke="#fb49b6" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22 22 V12 M28 22 V8" fill="none" stroke="#48e1fd" stroke-width="2" stroke-linecap="round"/>
+  <text x="42" y="20" font-family="Montserrat, Segoe UI, sans-serif" font-size="10" font-weight="600" letter-spacing="0.16em" fill="#e3e5e5">HYBRID / AI-ASSISTED</text>
+</svg>

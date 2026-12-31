@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 220" width="1600" height="220" role="img" aria-label="AN3S Strata discography timeline 2000 to 2026">
+  <title>AN3S Strata — Discography Timeline</title>
+  <desc>One vertical hairline per calendar year 2000-2026. Cyan Est. 2003 tick, pink current-year marker, four numbered release-tick slots.</desc>
+  <defs>
+    <linearGradient id="st-neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb49b6"/><stop offset="50%" stop-color="#9020ca"/><stop offset="100%" stop-color="#2476f0"/>
+    </linearGradient>
+  </defs>
+    <style>
+    .label { font-family: "Montserrat", "Segoe UI", sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.22em; fill: #ffffff; }
+    .eyebrow { font-family: "Montserrat", "Segoe UI", sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.24em; fill: #b2b1b6; }
+    .note { font-family: "Cascadia Code", ui-monospace, monospace; font-size: 11px; fill: #b2b1b6; }
+    .tabular { font-family: "Cascadia Code", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+  </style>
+  <rect width="1600" height="220" rx="18" fill="#03041d" stroke="url(#st-neon)" stroke-width="2"/>
+  <rect x="32" y="16" width="330" height="28" rx="10" fill="#03041d"/>
+  <text x="48" y="35" class="label">STRATA / DISCOGRAPHY</text>
+  <line x1="56" y1="150" x2="1544" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="80" y1="58" x2="80" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <text x="80" y="186" text-anchor="middle" class="tabular" fill="#b2b1b6">2000</text>
+  <line x1="134" y1="58" x2="134" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="188" y1="58" x2="188" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="242" y1="46" x2="242" y2="164" stroke="#48e1fd" stroke-width="2"/>
+  <text x="242" y="30" text-anchor="middle" class="eyebrow" fill="#85f5fd">EST. 2003</text>
+  <line x1="296" y1="58" x2="296" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="350" y1="58" x2="350" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <text x="350" y="186" text-anchor="middle" class="tabular" fill="#b2b1b6">2005</text>
+  <line x1="404" y1="58" x2="404" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="458" y1="58" x2="458" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="512" y1="58" x2="512" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="566" y1="58" x2="566" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="620" y1="58" x2="620" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <text x="620" y="186" text-anchor="middle" class="tabular" fill="#b2b1b6">2010</text>
+  <line x1="674" y1="58" x2="674" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="728" y1="58" x2="728" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="782" y1="58" x2="782" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="836" y1="58" x2="836" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="890" y1="58" x2="890" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <text x="890" y="186" text-anchor="middle" class="tabular" fill="#b2b1b6">2015</text>
+  <line x1="944" y1="58" x2="944" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="998" y1="58" x2="998" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="1052" y1="58" x2="1052" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="1106" y1="58" x2="1106" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="1160" y1="58" x2="1160" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <text x="1160" y="186" text-anchor="middle" class="tabular" fill="#b2b1b6">2020</text>
+  <line x1="1214" y1="58" x2="1214" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="1268" y1="58" x2="1268" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="1322" y1="58" x2="1322" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="1376" y1="58" x2="1376" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <line x1="1430" y1="58" x2="1430" y2="150" stroke="#d0ccd852" stroke-width="1"/>
+  <text x="1430" y="186" text-anchor="middle" class="tabular" fill="#b2b1b6">2025</text>
+  <line x1="1484" y1="46" x2="1484" y2="164" stroke="#fb49b6" stroke-width="3"/>
+  <text x="1484" y="30" text-anchor="middle" class="eyebrow" fill="#f589d7">2026</text>
+  <path d="M1336 132 L1344 122 L1352 132" fill="none" stroke="#fb49b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1336" y="112" class="note">AN3SM-001</text>
+  <path d="M1390 132 L1398 122 L1406 132" fill="none" stroke="#48e1fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1390" y="112" class="note">AN3SM-002</text>
+  <path d="M1444 132 L1452 122 L1460 132" fill="none" stroke="#fb49b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1444" y="112" class="note">AN3SM-003</text>
+  <path d="M1498 132 L1506 122 L1514 132" fill="none" stroke="#48e1fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1498" y="112" class="note">AN3SM-004</text>
+  <text x="56" y="208" class="note">ONE HAIRLINE PER CALENDAR YEAR 2000-2026 / CYAN EST. 2003 / PINK CURRENT YEAR / RELEASE TICKS = AN3SM-001..004 SLOTS</text>
+</svg>

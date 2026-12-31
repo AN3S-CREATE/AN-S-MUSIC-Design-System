@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AN3S-Music — Neon Night UI Components</title>
+  <link rel="stylesheet" href="an3s-music.css">
+  <style>
+    .ui-wrap { max-width: 1180px; margin: 0 auto; padding: 48px 24px 96px; }
+    .ui-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 48px; }
+    .ui-stack { display: grid; gap: 48px; }
+    .ui-two { display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; }
+    @media (max-width: 860px) { .ui-two { grid-template-columns: 1fr; } .ui-head { flex-direction: column; align-items: flex-start; } }
+    .ui-player-meta { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .ui-cover-chip { width: 48px; height: 48px; border-radius: 6px; background: #03041d; border: 1px solid #d0ccd852; display: grid; place-items: center; flex: none; }
+    .ui-time { display: flex; align-items: center; justify-content: space-between; font-size: 13px; color: #b2b1b6; }
+    .ui-badges { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .ui-cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  </style>
+</head>
+<body class="an3sm-root an3sm-space-ground an3sm-starfield an3sm-grain">
+  <div class="ui-wrap">
+    <header class="ui-head">
+      <div>
+        <p class="an3s-eyebrow">AN3S-MUSIC / NEON NIGHT COMPONENT KIT / V1.0.0</p>
+        <h1 class="an3s-heading" style="margin-top:12px">Signal, chaos, synthesis.</h1>
+        <p class="an3s-body" style="margin-top:8px">Working markup for the audio player bar, waveform scrubber, notched-tab tracklist, stems breakdown and Chaos Gap CTA.</p>
+      </div>
+      <div class="ui-badges">
+        <img src="../svg/badges/human-original.svg" width="208" height="32" alt="Human Original provenance badge">
+        <img src="../svg/badges/explicit-badge.svg" width="44" height="44" alt="Explicit content badge">
+      </div>
+    </header>
+
+    <main class="ui-stack">
+      <!-- 1. AUDIO PLAYER BAR + WAVEFORM SCRUBBER -->
+      <section aria-labelledby="player-heading">
+        <p class="an3s-label" id="player-heading">01 / AUDIO PLAYER BAR &amp; WAVEFORM SCRUBBER</p>
+        <div class="an3sm-player" style="margin-top:24px">
+          <div class="ui-player-meta">
+            <div class="ui-cover-chip" aria-hidden="true">
+              <img src="../svg/icons/vinyl-disc.svg" class="an3sm-icon--20" alt="">
+            </div>
+            <div style="min-width:0">
+              <div class="an3sm-track-title" id="now-title" style="font-size:18px;line-height:24px">Signal &amp; Synthesis</div>
+              <div class="an3sm-artist-credit">AN3S-MUSIC / AN3SM-001</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="an3sm-waveform" id="waveform" role="slider" tabindex="0"
+                 aria-label="Waveform scrubber" aria-valuemin="0" aria-valuemax="100" aria-valuenow="42"
+                 style="--an3sm-progress:42%">
+              <div class="an3sm-waveform__playhead" aria-hidden="true"></div>
+            </div>
+            <div class="ui-time an3sm-tabular">
+              <span id="elapsed">01:33</span>
+              <span id="total">03:42</span>
+            </div>
+          </div>
+
+          <div class="an3sm-transport">
+            <button type="button" class="an3sm-transport__button" aria-label="Previous track">
+              <img src="../svg/icons/loop-repeat.svg" class="an3sm-icon--20" alt="">
+            </button>
+            <button type="button" class="an3sm-transport__button an3sm-transport__button--lead" id="play-toggle" aria-label="Play" aria-pressed="false">
+              <img src="../svg/icons/play-pause.svg" class="an3sm-icon--20" alt="">
+            </button>
+            <button type="button" class="an3sm-transport__button" aria-label="Mastered status">
+              <img src="../svg/icons/master-check.svg" class="an3sm-icon--20" alt="">
+            </button>
+            <span class="an3sm-meta-chip an3sm-meta-chip--cyan an3sm-tabular">124 BPM</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. NOTCHED-TAB TRACKLIST PANEL -->
+      <section aria-labelledby="tracklist-heading" class="an3sm-panel">
+        <span class="an3sm-panel__tab" id="tracklist-heading">TRACKLIST</span>
+        <div class="ui-badges" style="margin-bottom:16px">
+          <span class="an3sm-meta-chip an3sm-meta-chip--pink an3sm-tabular">AN3SM-001</span>
+          <span class="an3sm-meta-chip an3sm-tabular">D MINOR</span>
+          <span class="an3sm-meta-chip an3sm-tabular">124 BPM</span>
+          <span class="an3sm-meta-chip an3sm-tabular">03:42</span>
+          <img src="../svg/badges/explicit-badge.svg" width="28" height="28" alt="Explicit content">
+        </div>
+        <hr class="an3sm-hairline">
+        <div id="track-rows">
+          <div class="an3sm-row" data-title="Signal &amp; Synthesis" data-time="03:42" tabindex="0">
+            <span class="an3sm-row__index an3sm-tabular">01</span>
+            <span class="an3sm-row__title"><strong class="an3s-body" style="color:#ffffff">Signal &amp; Synthesis</strong><br><span class="an3sm-row__meta">AN3S-MUSIC / ORIGINAL MIX</span></span>
+            <span class="an3sm-row__meta an3sm-tabular">124 BPM</span>
+            <span class="an3sm-row__meta an3sm-tabular">03:42</span>
+            <img src="../svg/icons/play-pause.svg" class="an3sm-icon--20" alt="">
+          </div>
+          <div class="an3sm-row" data-title="Pink Asks, Cyan Answers" data-time="04:06" tabindex="0">
+            <span class="an3sm-row__index an3sm-tabular">02</span>
+            <span class="an3sm-row__title"><strong class="an3s-body" style="color:#ffffff">Pink Asks, Cyan Answers</strong><br><span class="an3sm-row__meta">AN3S-MUSIC &amp; GUESTS / ORIGINAL MIX</span></span>
+            <span class="an3sm-row__meta an3sm-tabular">120 BPM</span>
+            <span class="an3sm-row__meta an3sm-tabular">04:06</span>
+            <img src="../svg/icons/waveform.svg" class="an3sm-icon--20" alt="">
+          </div>
+          <div class="an3sm-row" data-title="Chaos Gap" data-time="03:18" tabindex="0">
+            <span class="an3sm-row__index an3sm-tabular">03</span>
+            <span class="an3sm-row__title"><strong class="an3s-body" style="color:#ffffff">Chaos Gap</strong><br><span class="an3sm-row__meta">AN3S-MUSIC / INSTRUMENTAL</span></span>
+            <span class="an3sm-row__meta an3sm-tabular">116 BPM</span>
+            <span class="an3sm-row__meta an3sm-tabular">03:18</span>
+            <img src="../svg/icons/halo-orbit.svg" class="an3sm-icon--20" alt="">
+          </div>
+          <div class="an3sm-row" data-title="Strata (Acoustic)" data-time="03:54" tabindex="0">
+            <span class="an3sm-row__index an3sm-tabular">04</span>
+            <span class="an3sm-row__title"><strong class="an3s-body" style="color:#ffffff">Strata (Acoustic)</strong><br><span class="an3sm-row__meta">AN3S-MUSIC / STRIPPED-BACK</span></span>
+            <span class="an3sm-row__meta an3sm-tabular">92 BPM</span>
+            <span class="an3sm-row__meta an3sm-tabular">03:54</span>
+            <img src="../svg/icons/mic-vocals.svg" class="an3sm-icon--20" alt="">
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. STEMS / AI-PRODUCTION BREAKDOWN CARD + CHAOS GAP CTA -->
+      <div class="ui-two">
+        <section aria-labelledby="stems-heading" class="an3sm-panel">
+          <span class="an3sm-panel__tab" id="stems-heading">STEMS / PRODUCTION</span>
+          <p class="an3s-code" style="margin-bottom:16px">AN3SM-001 / STEM MANIFEST / 48 kHz / 24-BIT</p>
+          <div class="an3sm-stems" role="table" aria-label="Stem breakdown">
+            <div role="row"><span class="an3sm-stems__head">STEM</span></div>
+            <div role="row"><span class="an3sm-stems__head">ORIGIN</span></div>
+            <div role="row"><span class="an3sm-stems__head">POLARITY</span></div>
+            <div role="row"><span class="an3sm-stems__head">STATUS</span></div>
+
+            <div role="cell"><span class="an3sm-stems__pink">lead_vocals.wav</span></div>
+            <div role="cell">HUMAN</div>
+            <div role="cell">PINK</div>
+            <div role="cell" class="an3sm-stems__status--ready">MASTERED</div>
+
+            <div role="cell"><span class="an3sm-stems__cyan">analog_sub.wav</span></div>
+            <div role="cell">HUMAN</div>
+            <div role="cell">PINK</div>
+            <div role="cell" class="an3sm-stems__status--ready">MASTERED</div>
+
+            <div role="cell"><span class="an3sm-stems__cyan">modular_arp.wav</span></div>
+            <div role="cell">HUMAN</div>
+            <div role="cell">CYAN</div>
+            <div role="cell" class="an3sm-stems__status--ready">MASTERED</div>
+
+            <div role="cell"><span class="an3sm-stems__pink">harmonic_bed.wav</span></div>
+            <div role="cell">AI-ASSISTED</div>
+            <div role="cell">VIOLET</div>
+            <div role="cell" class="an3sm-stems__status--ready">DISCLOSURE SET</div>
+
+            <div role="cell"><span class="an3sm-stems__cyan">spatial_delay.wav</span></div>
+            <div role="cell">DSP</div>
+            <div role="cell">CYAN</div>
+            <div role="cell" class="an3sm-stems__status--clip">PEAK CHECK</div>
+          </div>
+          <div class="ui-badges" style="margin-top:16px">
+            <img src="../svg/badges/hybrid-ai-assisted.svg" width="224" height="32" alt="Hybrid AI-assisted disclosure badge">
+          </div>
+        </section>
+
+        <section aria-labelledby="gap-heading" class="an3sm-panel">
+          <span class="an3sm-panel__tab" id="gap-heading">CHAOS GAP / CTA</span>
+          <div class="an3sm-chaos-gap" style="margin-top:16px">
+            <div class="an3sm-chaos-gap__lead">
+              <p class="an3s-eyebrow">VOCALS / HUMAN</p>
+              <p class="an3s-label" style="margin-top:12px">PINK ASKS</p>
+            </div>
+            <div class="an3sm-chaos-gap__core">
+              <p class="an3s-eyebrow">2026-12-31</p>
+              <p class="an3s-action" style="margin-top:8px">PRE-SAVE</p>
+            </div>
+            <div class="an3sm-chaos-gap__answer">
+              <p class="an3s-eyebrow">SYSTEM / CODE</p>
+              <p class="an3s-label" style="margin-top:12px">CYAN ANSWERS</p>
+            </div>
+          </div>
+          <div class="ui-cta-row" style="margin-top:24px">
+            <button type="button" class="an3sm-btn an3sm-btn--primary">PRE-SAVE RELEASE</button>
+            <button type="button" class="an3sm-btn an3sm-btn--outline">BOOK TICKETS</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- 4. ICON SET DEMONSTRATION: 48px GLOW + 20px FLAT -->
+      <section aria-labelledby="icons-heading" class="an3sm-panel">
+        <span class="an3sm-panel__tab" id="icons-heading">TWO-TONE ICON SET / 48PX GLOW &amp; 20PX FLAT</span>
+        <div id="icon-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:24px;margin-top:16px"></div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+      const DURATION = 222; // 03:42 in seconds
+      const bars = [0.35, 0.62, 0.85, 0.48, 0.95, 0.70, 0.42, 0.88, 0.55, 0.76,
+        0.98, 0.60, 0.38, 0.82, 0.66, 0.91, 0.50, 0.74, 0.44, 0.86,
+        0.62, 0.96, 0.52, 0.78, 0.40, 0.90, 0.68, 0.58, 0.84, 0.46,
+        0.72, 0.93, 0.56, 0.80, 0.42, 0.64, 0.88, 0.50, 0.76, 0.34];
+      const waveform = document.getElementById("waveform");
+      const playToggle = document.getElementById("play-toggle");
+      const elapsed = document.getElementById("elapsed");
+      const total = document.getElementById("total");
+      const nowTitle = document.getElementById("now-title");
+      let progress = 42;
+
+      bars.forEach(function (height, index) {
+        const bar = document.createElement("div");
+        bar.className = "an3sm-waveform__bar";
+        bar.style.height = Math.round(height * 40) + "px";
+        bar.dataset.index = String(index);
+        waveform.insertBefore(bar, waveform.firstChild);
+      });
+      // Preserve playhead as last child for correct stacking
+      waveform.appendChild(document.querySelector(".an3sm-waveform__playhead"));
+
+      function fmt(seconds) {
+        const m = String(Math.floor(seconds / 60)).padStart(2, "0");
+        const s = String(Math.floor(seconds % 60)).padStart(2, "0");
+        return m + ":" + s;
+      }
+      function render() {
+        waveform.style.setProperty("--an3sm-progress", progress + "%");
+        waveform.setAttribute("aria-valuenow", String(Math.round(progress)));
+        const playedCount = Math.round((progress / 100) * bars.length);
+        const items = waveform.querySelectorAll(".an3sm-waveform__bar");
+        items.forEach(function (bar, index) {
+          bar.classList.toggle("an3sm-waveform__bar--played", index < playedCount);
+          bar.classList.toggle("an3sm-waveform__bar--clip", index === 11);
+        });
+        elapsed.textContent = fmt((progress / 100) * DURATION);
+        total.textContent = fmt(DURATION);
+      }
+      function seekFromEvent(event) {
+        const rect = waveform.getBoundingClientRect();
+        progress = Math.max(0, Math.min(100, ((event.clientX - rect.left) / rect.width) * 100));
+        render();
+      }
+      waveform.addEventListener("pointerdown", seekFromEvent);
+      waveform.addEventListener("keydown", function (event) {
+        if (event.key === "ArrowRight") { progress = Math.min(100, progress + 2); render(); }
+        if (event.key === "ArrowLeft") { progress = Math.max(0, progress - 2); render(); }
+        if (event.key === "Home") { progress = 0; render(); }
+        if (event.key === "End") { progress = 100; render(); }
+      });
+      playToggle.addEventListener("click", function () {
+        const pressed = playToggle.getAttribute("aria-pressed") === "true";
+        playToggle.setAttribute("aria-pressed", String(!pressed));
+        playToggle.setAttribute("aria-label", pressed ? "Play" : "Pause");
+      });
+      document.querySelectorAll(".an3sm-row").forEach(function (row) {
+        function select() {
+          nowTitle.textContent = row.dataset.title;
+          document.getElementById("total").textContent = row.dataset.time;
+          progress = 0;
+          render();
+        }
+        row.addEventListener("click", select);
+        row.addEventListener("keydown", function (event) {
+          if (event.key === "Enter" || event.key === " ") { event.preventDefault(); select(); }
+        });
+      });
+      const iconNames = ["play-pause", "waveform", "equalizer", "stem-split", "mic-vocals",
+        "synth-keys", "vinyl-disc", "cassette-tape", "headphones", "bpm-metronome",
+        "loop-repeat", "live-speaker", "lyrics-script", "master-check", "halo-orbit", "circuit-spatial"];
+      const iconGrid = document.getElementById("icon-grid");
+      iconNames.forEach(function (name) {
+        const cell = document.createElement("div");
+        cell.style.cssText = "display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid #d0ccd852";
+        const big = document.createElement("img");
+        big.className = "an3sm-icon--48";
+        big.alt = name + " 48px";
+        big.src = "../svg/icons/" + name + ".svg";
+        const small = document.createElement("img");
+        small.className = "an3sm-icon--20";
+        small.alt = name + " 20px";
+        small.src = "../svg/icons/" + name + ".svg";
+        const label = document.createElement("span");
+        label.className = "an3s-caption";
+        label.style.cssText = "font-family:Cascadia Code,monospace";
+        label.textContent = name;
+        cell.appendChild(big);
+        cell.appendChild(small);
+        cell.appendChild(label);
+        iconGrid.appendChild(cell);
+      });
+      render();
+    })();
+  </script>
+</body>
+</html>

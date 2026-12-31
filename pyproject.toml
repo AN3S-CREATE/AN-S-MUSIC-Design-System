@@ -25,3 +25,8 @@ exclude = [".venv", "Caracters_exsample", "assets"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# Embedded SVG/HTML template literals are single-line vector markup by design.
+"an3s-music-design-system/scripts/build_diagrams.py" = ["E501"]
+"an3s-music-design-system/scripts/build_icons.py" = ["E501"]

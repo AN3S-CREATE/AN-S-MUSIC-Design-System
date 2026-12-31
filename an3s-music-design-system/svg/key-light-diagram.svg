@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" role="img" aria-label="Key-to-rim lighting diagram overhead schematic">
+  <title>Key-to-Rim Lighting Diagram — Overhead</title>
+  <desc>Neutral 5000-5600K beauty key at 35 degrees left-front 45 percent, pink rim 120 degrees camera-left, cyan rim 120 degrees camera-right, fill 30-45 degrees off-axis, one halo behind subject.</desc>
+  <defs>
+    <linearGradient id="kl-neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb49b6"/><stop offset="50%" stop-color="#9020ca"/><stop offset="100%" stop-color="#2476f0"/>
+    </linearGradient>
+  </defs>
+    <style>
+    .label { font-family: "Montserrat", "Segoe UI", sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.22em; fill: #ffffff; }
+    .eyebrow { font-family: "Montserrat", "Segoe UI", sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.24em; fill: #b2b1b6; }
+    .note { font-family: "Cascadia Code", ui-monospace, monospace; font-size: 11px; fill: #b2b1b6; }
+    .tabular { font-family: "Cascadia Code", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+  </style>
+  <rect width="1000" height="620" rx="18" fill="#03041d" stroke="url(#kl-neon)" stroke-width="2"/>
+  <rect x="32" y="20" width="380" height="30" rx="10" fill="#03041d"/>
+  <text x="48" y="40" class="label">KEY-TO-RIM LIGHTING / OVERHEAD</text>
+  <!-- Concentric reference circles -->
+  <circle cx="500" cy="320" r="220" fill="none" stroke="#d0ccd852" stroke-width="1" stroke-dasharray="6 6"/>
+  <circle cx="500" cy="320" r="140" fill="none" stroke="#d0ccd852" stroke-width="1" stroke-dasharray="6 6"/>
+  <!-- Single halo ring behind subject -->
+  <circle cx="500" cy="270" r="76" fill="none" stroke="url(#kl-neon)" stroke-width="4"/>
+  <!-- Subject ellipse -->
+  <ellipse cx="500" cy="320" rx="44" ry="52" fill="#080a24" stroke="#e3e5e5" stroke-width="2"/>
+  <text x="500" y="326" text-anchor="middle" class="eyebrow" fill="#ffffff">SUBJECT</text>
+  <!-- Camera bottom center -->
+  <rect x="462" y="520" width="76" height="44" rx="6" fill="#080a24" stroke="#b2b1b68c" stroke-width="2"/>
+  <text x="500" y="548" text-anchor="middle" class="eyebrow">CAMERA</text>
+  <line x1="500" y1="520" x2="500" y2="372" stroke="#d0ccd852" stroke-width="1" stroke-dasharray="6 6"/>
+  <!-- Beauty key 35 degrees left-front -->
+  <line x1="330" y1="445" x2="466" y2="340" stroke="#e3e5e5" stroke-width="2"/>
+  <circle cx="330" cy="445" r="18" fill="#03041d" stroke="#e3e5e5" stroke-width="2"/>
+  <text x="120" y="452" class="eyebrow" fill="#ffffff">BEAUTY KEY 5000-5600K</text>
+  <text x="120" y="474" class="note">35 DEG LEFT-FRONT / 20 DEG ABOVE / 45 PERCENT FILL</text>
+  <!-- Pink rim camera-left 120 degrees -->
+  <line x1="180" y1="210" x2="450" y2="300" stroke="#fb49b6" stroke-width="2"/>
+  <circle cx="180" cy="210" r="18" fill="#03041d" stroke="#fb49b6" stroke-width="2"/>
+  <text x="40" y="174" class="eyebrow" fill="#f589d7">PINK RIM / LEFT</text>
+  <text x="40" y="194" class="note">120 DEG CAMERA-LEFT / 15 ABOVE / RATIO 1.0</text>
+  <!-- Cyan rim camera-right 120 degrees -->
+  <line x1="820" y1="210" x2="550" y2="300" stroke="#48e1fd" stroke-width="2"/>
+  <circle cx="820" cy="210" r="18" fill="#03041d" stroke="#48e1fd" stroke-width="2"/>
+  <text x="690" y="174" class="eyebrow" fill="#85f5fd">CYAN RIM / RIGHT</text>
+  <text x="690" y="194" class="note">120 DEG CAMERA-RIGHT / 15 ABOVE / RATIO 1.0</text>
+  <!-- Off-axis fill 30-45 degrees -->
+  <line x1="740" y1="445" x2="534" y2="340" stroke="#b2b1b68c" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <circle cx="740" cy="445" r="14" fill="#03041d" stroke="#b2b1b68c" stroke-width="1.5"/>
+  <text x="640" y="490" class="note">FILL 30-45 DEG OFF-AXIS / 5200K / 25 PERCENT</text>
+  <text x="40" y="596" class="note">GLARE CONTROL: NO FRONTAL SPECULAR SOURCE / OUTER LENS RIM GLINT ONLY / IRIS AND PUPIL 100 PERCENT LEGIBLE / 1 HALO MAX</text>
+</svg>

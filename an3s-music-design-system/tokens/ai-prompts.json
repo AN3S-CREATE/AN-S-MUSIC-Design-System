@@ -1,0 +1,80 @@
+{
+  "id": "an3sm-ai-prompts-1.0.0",
+  "globalSlotDefinitions": {
+    "[RELEASE_TITLE]": "Exact uppercase or sentence-case track or release title",
+    "[CATALOG_ID]": "Catalog ID in AN3SM-001 form",
+    "[BPM]": "Integer tempo, numeric only",
+    "[KEY]": "Musical key, e.g. D MINOR",
+    "[WARDROBE]": "One of WD-01 Stage, WD-02 Studio, WD-03 Street, WD-04 Acoustic, WD-05 Executive",
+    "[EXPRESSION]": "One of EX-01 through EX-12 from character-bible.an3s-music.json",
+    "[GENRE]": "One of A Cyberpunk Electronic, B Afro-Electronic SA Club, C Hybrid Alt Acoustic Bilingual",
+    "[DURATION_S]": "Loop duration in seconds, 3 to 8"
+  },
+  "lightingLock": "Neutral 5000-5600K beauty key at 45 percent, #fb49b6 rim camera-left, #48e1fd and #2476f0 rim camera-right, 30-45 degree off-axis fill at 25 percent, strictly ONE halo ring transitioning pink to violet to blue behind head and shoulders, dark #03041d ground fading to #000000, outer lens rim glint only with pupils and irises fully legible, 2.5 percent monochrome dither over dark gradients",
+  "negativePromptMaster": "light theme, white background, light gray studio, daylight, sunset, warm amber wash, neon face paint, violet text, pink and cyan swapped sides, wrong polarity, missing eyeglasses, round eyeglasses, oversized glasses, opaque white lens reflection, full bushy beard, clean shaven, cheek scar, compass rose chest tattoo, hoop earrings, hospital gown, oxygen cannula, extra fingers, extra hands, fused fingers, melting microphone, distorted synth keys, cartoon eyes, mascot, emoji, exclamation mark, drop shadow, double halo, angel wings, religious iconography, illegible eyes, anime cel shading, lowercase AN3S, ANES, An3s, A.N.3.S",
+  "templates": [
+    {
+      "id": "TPL-01",
+      "name": "Hero Album Cover",
+      "aspectRatio": "1:1",
+      "resolution": "3000x3000",
+      "positivePrompt": "AN3SM_PERSONA, [WARDROBE], [EXPRESSION], thin dark rectangular eyeglasses, neatly trimmed mustache and compact goatee, dark brown swept-back short-sided hair, warm-light adult South African man, calm commanding presence, 85mm portrait, subject centered within a single pink-to-violet-to-blue neon halo ring, #fb49b6 rim camera-left and #48e1fd and #2476f0 rim camera-right, deep-space #03041d ground fading to #000000 with #250533 nebula haze lower left, pink smoke lower left, electric blue smoke right, pinpoint stars and upper-right streaks, upper-left #48e1fd circuit traces, flat bold rounded graphic blocks pink vertical left and cyan square right with violet pill bridge over blue block and concentric black halo arcs, reserved clean top slot for locked parent AN3S wordmark and additive MUSIC descriptor, Chaos Gap title band reading [RELEASE_TITLE] with [CATALOG_ID], [BPM] BPM, [KEY], [GENRE], 2.5 percent monochrome dither, crisp recognition at 64x64, photoreal Tier 1",
+      "lightingLock": "lightingLock",
+      "negativePrompt": "negativePromptMaster + crowded composition, illegible small title, decorative border, mockup frame, text artifacts, misspelled AN3S"
+    },
+    {
+      "id": "TPL-02",
+      "name": "Orthographic Character Turnaround Sheet",
+      "aspectRatio": "16:9",
+      "resolution": "1920x1080",
+      "positivePrompt": "AN3SM_PERSONA orthographic six-view turnaround sheet on deep-space #03041d, columns labeled FRONT, 3/4 LEFT, LEFT PROFILE, BACK, RIGHT PROFILE, 3/4 RIGHT, identical height with ten thin #d0ccd852 horizontal guides at head top, eye line, chin, shoulders, chest, waist, hips, knees, ankles and feet, 7.8 heads tall, [WARDROBE], thin dark rectangular eyeglasses with temple alignment visible, neatly trimmed mustache and compact goatee, dark brown swept-back hair, architectural blazer center seam and small pink numeral 3 tab on back view only, neutral 5000-5600K studio key with #fb49b6 left rim and #48e1fd right rim, single halo arc behind the front view only, camera 85mm equivalent, clean technical layout, no invented back illustration, Tier 1 photoreal",
+      "lightingLock": "lightingLock",
+      "negativePrompt": "negativePromptMaster + mismatched views, different face per column, different wardrobe per column, white or light gray background, overlapping figures, extra limbs"
+    },
+    {
+      "id": "TPL-03",
+      "name": "12-Expression Portrait Grid",
+      "aspectRatio": "16:9",
+      "resolution": "1920x1080",
+      "positivePrompt": "AN3SM_PERSONA 4x3 expression portrait grid on deep-space #03041d with #d0ccd852 hairline cell dividers, twelve labeled bust portraits of the exact same man: 01 Neutral Authority, 02 Studio Focus, 03 Mid-Verse Narrative, 04 Chorus Intensity, 05 Pre-Drop Calm, 06 Crowd-Drop Release, 07 Reflective Acoustic Vulnerability, 08 Whisper Intimate, 09 Unfiltered Studio Laugh, 10 Glasses-Glint Calculation with horizontal neon outer-rim streak and 70 percent clear lens, 11 Chaos Glitch High Energy, 12 Mentor Keynote Bridge, thin dark rectangular eyeglasses and trimmed mustache plus goatee identical in all twelve cells, [WARDROBE], #fb49b6 rim camera-left and #48e1fd rim camera-right, neutral 5000-5600K beauty key preserving natural skin tone, no cell shows swapped polarity, Tier 1 photoreal",
+      "lightingLock": "lightingLock",
+      "negativePrompt": "negativePromptMaster + inconsistent identity between cells, changed eyewear, missing goatee, exaggerated cartoon expressions, duplicate eyes, motion blur across all cells"
+    },
+    {
+      "id": "TPL-04",
+      "name": "Spotify Canvas Vertical Loop",
+      "aspectRatio": "9:16",
+      "resolution": "1080x1920",
+      "positivePrompt": "AN3SM_PERSONA seamless [DURATION_S] second vertical music loop, 9:16, upper 180px clean slot for locked AN3S-Music lockup, center 720x960 zone kept visually clear of player chrome with only soft starfield and nebula haze, lower waveform strip with #fb49b6 played bars transitioning to #48e1fd buffered bars and white Chaos Gap playhead, single pink-to-violet-to-blue halo ring breathing at 1/4 beat of [BPM] BPM, slow 3 percent orbital camera arc, #fb49b6 rim camera-left and #48e1fd rim camera-right, deep-space #03041d to #000000 ground, #250533 nebula lower left, upper-right star streaks, upper-left #48e1fd circuit pulse, no flash above 2 Hz, 2.5 percent monochrome dither, Tier 2 semi-real neon-graphic",
+      "lightingLock": "lightingLock",
+      "negativePrompt": "negativePromptMaster + text in center safe zone, strobe, white flash, scrolling lyrics, busy background, chroma aberration on face"
+    },
+    {
+      "id": "TPL-05",
+      "name": "YouTube Music-Video Keyframe / Thumbnail",
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "positivePrompt": "AN3SM_PERSONA [EXPRESSION], [WARDROBE], placed in the right third of a 16:9 composition, left third reserved deep-space #03041d negative space for [RELEASE_TITLE] in Montserrat 700 uppercase white with one #f589d7 emphasized word, thin dark rectangular eyeglasses, trimmed mustache and compact goatee, 85mm, single pink-to-violet-to-blue halo ring behind head and shoulders, #fb49b6 rim camera-left and #48e1fd and #2476f0 rim camera-right, stage-wall blue glow right, deep-space starfield, pink lower-left smoke, 2.5 percent monochrome dither, high contrast at 320x180, [GENRE], Tier 2 semi-real neon-graphic",
+      "lightingLock": "lightingLock",
+      "negativePrompt": "negativePromptMaster + subject centered over title, unreadable title, clickbait arrows, red yellow boxes, emoji, exclamation mark, crowded composition"
+    },
+    {
+      "id": "TPL-06",
+      "name": "Lyric Video Visual Backdrop",
+      "aspectRatio": "16:9",
+      "resolution": "1920x1080",
+      "positivePrompt": "Low-density AN3S-Music Neon Night lyric video backdrop on deep-space #03041d fading to #000000, central 900x420 zone completely clear of objects, figures and bright light for white Montserrat 700 subtitle text, subtle #250533 nebula haze lower left, soft #fb49b6 left smoke and #2476f0 right smoke at low opacity, sparse pinpoint stars, thin single pink-to-violet-to-blue halo arc in upper background well above subtitle zone, upper-left #48e1fd circuit traces pulsing on [BPM] BPM transients, sparse bottom waveform bars in #fb49b6 and #48e1fd, 2.5 percent monochrome dither to prevent H.264 banding, no human face, no logos, no words in image, Tier 2",
+      "lightingLock": "lightingLock",
+      "negativePrompt": "negativePromptMaster + busy center, bright center light, baked-in lyrics, watermark, stock photo, daylight, high frequency flicker above 2 Hz"
+    },
+    {
+      "id": "TPL-07",
+      "name": "Acoustic / Companion-Entity Instrumental Cover",
+      "aspectRatio": "1:1",
+      "resolution": "3000x3000",
+      "positivePrompt": "AN3S-Music 3-Core Companion Entity instrumental cover, 1:1, NO HUMAN FACE, minimal floating octahedral geometric core in #080a24 housing a flat-top bevelled numeral 3 neon outline derived from #fb49b6 left and #48e1fd right with #9020ca midpoint only, single pink-to-violet-to-blue halo ring behind core, six floating #48e1fd circuit nodes, sparse bottom equalizer bars transitioning #fb49b6 through #d395f0 to #48e1fd, deep-space #03041d ground fading to #000000, #250533 nebula lower left, pinpoint stars, upper-right streaks, reserved top slot for locked parent AN3S wordmark and additive MUSIC descriptor, Chaos Gap band with [RELEASE_TITLE] and [CATALOG_ID], [BPM] BPM, [KEY], [GENRE], 2.5 percent monochrome dither, crisp at 64x64, no cartoon eyes, no mascot",
+      "lightingLock": "lightingLock",
+      "negativePrompt": "negativePromptMaster + human face, portrait, cartoon eyes, smiling mascot, angel wings, double halo, glowing text in violet, crowded geometry"
+    }
+  ]
+}

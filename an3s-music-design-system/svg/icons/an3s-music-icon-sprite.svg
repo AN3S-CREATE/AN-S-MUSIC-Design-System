@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <title>AN3S-Music two-tone icon sprite — 16 symbols</title>
+  <symbol id="an3sm-play-pause" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><path d="M10 13 L28 24 L10 35 Z"/></g>
+    <g stroke="#48e1fd"><path d="M35 14 V34 M41 14 V34"/></g>
+  </symbol>
+  <symbol id="an3sm-waveform" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><path d="M8 19 V29 M14 13 V35 M20 8 V40"/></g>
+    <g stroke="#48e1fd"><path d="M28 15 V33 M34 11 V37 M40 18 V30"/></g>
+  </symbol>
+  <symbol id="an3sm-equalizer" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><path d="M10 40 V26 M20 40 V16"/></g>
+    <g stroke="#48e1fd"><path d="M30 40 V22 M40 40 V10"/></g>
+  </symbol>
+  <symbol id="an3sm-stem-split" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><path d="M24 40 V28 M24 28 L12 18 M24 28 L36 18"/></g>
+    <g stroke="#48e1fd"><circle cx="12" cy="14" r="4"/><circle cx="36" cy="14" r="4"/><circle cx="24" cy="42" r="3"/></g>
+  </symbol>
+  <symbol id="an3sm-mic-vocals" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><rect x="18" y="6" width="12" height="22" rx="6"/><path d="M12 22 A12 12 0 0 0 36 22 M24 34 V42 M16 42 H32"/></g>
+    <g stroke="#48e1fd"><path d="M20 14 H28 M20 19 H28"/></g>
+  </symbol>
+  <symbol id="an3sm-synth-keys" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><rect x="6" y="12" width="36" height="24" rx="4"/><path d="M15 12 V36 M24 12 V36 M33 12 V36"/></g>
+    <g stroke="#48e1fd"><path d="M12 12 V22 H15 M21 12 V22 H24 M30 12 V22 H33 M39 12 V22"/></g>
+  </symbol>
+  <symbol id="an3sm-vinyl-disc" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="5"/></g>
+    <g stroke="#48e1fd"><path d="M24 10 A14 14 0 0 1 38 24 M10 24 A14 14 0 0 0 24 38"/></g>
+  </symbol>
+  <symbol id="an3sm-cassette-tape" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><rect x="6" y="12" width="36" height="24" rx="3"/><circle cx="17" cy="24" r="4"/><circle cx="31" cy="24" r="4"/></g>
+    <g stroke="#48e1fd"><path d="M12 36 L15 30 H33 L36 36 M10 16 H38"/></g>
+  </symbol>
+  <symbol id="an3sm-headphones" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><path d="M10 26 V22 A14 14 0 0 1 38 22 V26"/><rect x="6" y="26" width="7" height="12" rx="3"/><rect x="35" y="26" width="7" height="12" rx="3"/></g>
+    <g stroke="#48e1fd"><path d="M38 32 V36 A6 6 0 0 1 32 42 H28"/></g>
+  </symbol>
+  <symbol id="an3sm-bpm-metronome" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><path d="M24 8 L38 40 H10 Z"/></g>
+    <g stroke="#48e1fd"><path d="M24 12 L34 34 M20 24 H28 M14 40 H34"/></g>
+  </symbol>
+  <symbol id="an3sm-loop-repeat" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><path d="M14 18 H34 A6 6 0 0 1 40 24 V26 M34 12 L40 18 L34 24"/></g>
+    <g stroke="#48e1fd"><path d="M34 30 H14 A6 6 0 0 1 8 24 V22 M14 36 L8 30 L14 24"/></g>
+  </symbol>
+  <symbol id="an3sm-live-speaker" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><rect x="10" y="6" width="16" height="36" rx="3"/><circle cx="18" cy="32" r="5"/></g>
+    <g stroke="#48e1fd"><circle cx="18" cy="16" r="5"/><path d="M32 16 A10 10 0 0 1 32 32 M36 11 A16 16 0 0 1 36 37"/></g>
+  </symbol>
+  <symbol id="an3sm-lyrics-script" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><path d="M8 12 H28 M8 20 H36 M8 28 H24 M8 36 H30"/></g>
+    <g stroke="#48e1fd"><path d="M34 10 V22 M30 22 H38"/></g>
+  </symbol>
+  <symbol id="an3sm-master-check" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><circle cx="24" cy="24" r="18"/><path d="M15 24 L21 30 L33 18"/></g>
+    <g stroke="#48e1fd"><path d="M24 4 V8 M24 40 V44 M4 24 H8 M40 24 H44"/></g>
+  </symbol>
+  <symbol id="an3sm-halo-orbit" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><circle cx="24" cy="24" r="12"/><path d="M24 6 A18 18 0 0 1 42 24"/></g>
+    <g stroke="#48e1fd"><path d="M24 42 A18 18 0 0 1 6 24"/><circle cx="24" cy="6" r="2"/><circle cx="42" cy="24" r="2"/></g>
+  </symbol>
+  <symbol id="an3sm-circuit-spatial" viewBox="0 0 48 48" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fb49b6"><path d="M8 12 H20 L26 18 H40 M8 36 H18 L24 30 H40"/></g>
+    <g stroke="#48e1fd"><circle cx="8" cy="12" r="2"/><circle cx="40" cy="18" r="2"/><circle cx="8" cy="36" r="2"/><circle cx="40" cy="30" r="2"/><path d="M24 24 H34"/></g>
+  </symbol>
+</svg>

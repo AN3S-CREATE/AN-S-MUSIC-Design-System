@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="AN3S-Music sub-brand lockup alignment template">
+  <title>AN3S-Music — Horizontal Lockup Alignment Template</title>
+  <desc>LOCKED PARENT ASSET SLOT: official AN3S wordmark referenced by file, never redrawn. Additive MUSIC descriptor aligned to cap height. Clear space equals one numeral-3 height on all sides. Flat fallback below 120px.</desc>
+  <defs>
+    <linearGradient id="an3sm-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f589d7"/>
+      <stop offset="50%" stop-color="#d395f0"/>
+      <stop offset="100%" stop-color="#85f5fd"/>
+    </linearGradient>
+    <linearGradient id="an3sm-neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb49b6"/>
+      <stop offset="50%" stop-color="#9020ca"/>
+      <stop offset="100%" stop-color="#2476f0"/>
+    </linearGradient>
+    <style>
+      .guide { stroke: #d0ccd852; stroke-width: 1; stroke-dasharray: 6 6; fill: none; }
+      .slot { stroke: #b2b1b68c; stroke-width: 1; fill: none; }
+      .desc { font-family: "Montserrat", "Segoe UI", system-ui, sans-serif; font-weight: 800; letter-spacing: 0.22em; }
+      .note { font-family: "Cascadia Code", ui-monospace, monospace; font-size: 11px; fill: #b2b1b6; letter-spacing: 0.04em; }
+      .tab { font-family: "Montserrat", "Segoe UI", system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.22em; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <!-- Ground: deep-space, never light -->
+  <rect width="960" height="360" fill="#03041d"/>
+  <path d="M0 300 Q 200 250 430 310 T 960 280 L960 360 L0 360 Z" fill="#250533" opacity="0.55"/>
+  <circle cx="180" cy="330" r="120" fill="#fb49b6" opacity="0.08"/>
+  <circle cx="800" cy="320" r="120" fill="#2476f0" opacity="0.10"/>
+
+  <!-- Notched tab label -->
+  <rect x="32" y="20" width="236" height="28" rx="10" fill="#03041d"/>
+  <text x="46" y="39" class="tab">LOCKUP ALIGNMENT</text>
+  <rect x="32" y="48" width="896" height="268" rx="18" fill="#080a24" stroke="url(#an3sm-neon)" stroke-width="2"/>
+
+  <!-- Clear-space guides: 1x numeral-3 height = 90 parent units scaled 1.276 = 115px -->
+  <rect x="96" y="84" width="768" height="156" class="guide"/>
+  <line x1="96" y1="64" x2="96" y2="268" class="guide"/>
+  <line x1="864" y1="64" x2="864" y2="268" class="guide"/>
+  <line x1="96" y1="64" x2="864" y2="64" class="guide"/>
+  <line x1="96" y1="268" x2="864" y2="268" class="guide"/>
+  <text x="104" y="76" class="note">CLEAR SPACE = 1x NUMERAL 3 HEIGHT (115px AT THIS SCALE)</text>
+
+  <!-- Locked parent wordmark slot: referenced, never redrawn -->
+  <rect x="128" y="118" width="480" height="98" class="slot"/>
+  <image href="../../assets/brand/Logos/an3s-wordmark.svg" x="128" y="104" width="480" height="157" preserveAspectRatio="xMinYMid meet" role="img" aria-label="AN3S locked parent wordmark"/>
+  <text x="128" y="238" class="note">PARENT_ASSET_SLOT_LOCKED — assets/brand/Logos/an3s-wordmark.svg</text>
+
+  <!-- Additive descriptor: gap = 0.25 * W = 120px -->
+  <line x1="608" y1="118" x2="608" y2="216" stroke="#d0ccd852" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="632" y="198" class="desc" font-size="44" fill="url(#an3sm-glow)">MUSIC</text>
+  <text x="632" y="238" class="note">MONTSERRAT 800 / 0.22em / GRADIENT-GLOW</text>
+
+  <!-- Polarity rails and footer notes -->
+  <line x1="48" y1="286" x2="480" y2="286" stroke="#fb49b6" stroke-width="2"/>
+  <line x1="480" y1="286" x2="912" y2="286" stroke="#2476f0" stroke-width="2"/>
+  <text x="48" y="306" class="note">PINK LEADS (LEFT / TOP / HUMAN)</text>
+  <text x="912" y="306" text-anchor="end" class="note">CYAN ANSWERS (RIGHT / BOTTOM / SYSTEM)</text>
+  <text x="480" y="332" text-anchor="middle" class="note" fill="#85f5fd">W >= 120px: PARENT GLOW ON | W &lt; 120px: FLAT WORDMARK, DESCRIPTOR OMITTED, AVATAR USES an3s-mark.svg</text>
+</svg>

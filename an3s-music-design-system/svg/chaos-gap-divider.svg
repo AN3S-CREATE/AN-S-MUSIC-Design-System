@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Chaos Gap three-part divider">
+  <title>Chaos Gap Three-Part Divider</title>
+  <desc>Pink lead field, deep-space gap of 2x numeral-3 height holding only the core offer, cyan answer field.</desc>
+  <defs>
+    <linearGradient id="cg-neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb49b6"/><stop offset="50%" stop-color="#9020ca"/><stop offset="100%" stop-color="#2476f0"/>
+    </linearGradient>
+  </defs>
+    <style>
+    .label { font-family: "Montserrat", "Segoe UI", sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 0.22em; fill: #ffffff; }
+    .eyebrow { font-family: "Montserrat", "Segoe UI", sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.24em; fill: #b2b1b6; }
+    .note { font-family: "Cascadia Code", ui-monospace, monospace; font-size: 11px; fill: #b2b1b6; }
+    .tabular { font-family: "Cascadia Code", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+  </style>
+  <rect width="1200" height="180" rx="18" fill="#03041d" stroke="url(#cg-neon)" stroke-width="2"/>
+  <rect x="0" y="0" width="488" height="180" rx="18" fill="#250533" opacity="0.35"/>
+  <line x1="488" y1="0" x2="488" y2="180" stroke="#fb49b6" stroke-width="2"/>
+  <line x1="712" y1="0" x2="712" y2="180" stroke="#48e1fd" stroke-width="2"/>
+  <text x="40" y="76" class="label">PINK ASKS</text>
+  <text x="40" y="104" class="eyebrow">VOCALS / HUMAN IMPULSE / CROWD ENERGY</text>
+  <text x="600" y="96" text-anchor="middle" class="label">PRE-SAVE</text>
+  <text x="1160" y="76" text-anchor="end" class="label">CYAN ANSWERS</text>
+  <text x="1160" y="104" text-anchor="end" class="eyebrow">SYNTHS / STEMS / MASTERING</text>
+  <line x1="40" y1="142" x2="458" y2="142" stroke="#fb49b6" stroke-width="2"/>
+  <line x1="742" y1="142" x2="1160" y2="142" stroke="#48e1fd" stroke-width="2"/>
+  <text x="600" y="166" text-anchor="middle" class="note">CENTRAL GAP = 224px = 2x NUMERAL 3 HEIGHT — ONLY CORE OFFER, DATE OR SINGLE CTA</text>
+</svg>

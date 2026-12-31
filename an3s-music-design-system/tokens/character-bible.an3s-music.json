@@ -1,0 +1,357 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "id": "an3sm-character-bible-1.0.0",
+  "title": "AN3S-Music Persona & Visual Continuity Bible",
+  "version": "1.0.0",
+  "date": "2026-12-31",
+  "parentAuthority": {
+    "id": "AN3S",
+    "designSystemCommit": "7d2a91392611c8310e000f131716b0ca2ac05e52",
+    "taglineVerbatim": "Fueling growth at the intersection of Strategy, Chaos, and Experimental Tech.",
+    "brandLaw": "Pink asks, cyan answers.",
+    "oneTheme": "Neon Night",
+    "founderSince": 2003,
+    "country": "South Africa",
+    "privacyRule": "No real-person identification, no biographical facts, no deepfake likeness claims. This schema describes a canonical fictionalised persona anchored to an approved portrait baseline, not a biometric identity."
+  },
+  "triggerToken": "AN3SM_PERSONA",
+  "identityAnchors": {
+    "subject": "The AN3S-Music Artist / Producer Persona",
+    "demographic": "Adult South African man, calm commanding presence, warm-light skin tone",
+    "skin": {
+      "baseDescription": "Warm-light natural skin, neutral 5000K-5600K beauty key preserved",
+      "note": "Skin tone is described in lighting terms, never mapped to a neon brand token; exact pixel values are set from the approved anchor portrait during Tier 1 capture."
+    },
+    "hair": {
+      "color": "Dark brown",
+      "shape": "Short on sides, neatly swept back or side-parted with slight natural volume on top",
+      "silhouette": "Clean tapered side fade, controlled top sweep, no wet tousled locks, no curls"
+    },
+    "eyewear": {
+      "criticalAnchor": true,
+      "frame": "Dark thin-framed rectangular eyeglasses",
+      "frameWidthMm": 140,
+      "rimThicknessMm": 2.2,
+      "bridge": "Low-profile keyhole bridge, dark gunmetal",
+      "lens": "Clear optical glass, anti-reflective coating",
+      "glareProtocol": "Fill lights 30-45 degrees off-axis; subtle neon rim reflection on outer lens rim only; pupils and irises 100 percent legible in every frame"
+    },
+    "facialHair": {
+      "criticalAnchor": true,
+      "shape": "Neatly trimmed mustache connected to a compact goatee/chin beard framing light-stubble cheeks",
+      "density": "Trimmed, defined cheek line, never full bushy beard, never clean-shaven except explicitly labelled Era Variant",
+      "color": "Dark brown matching hair"
+    },
+    "expression": {
+      "baseline": "Composed, focused, direct eye contact, subtle knowing intensity rather than exaggerated grin"
+    },
+    "signatureLighting": {
+      "leftRim": { "hex": "#fb49b6", "token": "pink", "role": "human lead, camera-left" },
+      "rightRim": { "hex": "#48e1fd", "token": "cyan", "secondary": "#2476f0", "role": "system answer, camera-right" },
+      "halo": {
+        "count": 1,
+        "gradient": "linear-gradient(90deg, #fb49b6 0%, #9020ca 50%, #2476f0 100%)",
+        "position": "Behind head and shoulders, never double-stacked, no religious or wing iconography"
+      }
+    },
+    "hardExclusions": [
+      "cheek scar from unrelated reference set",
+      "compass rose chest tattoo from unrelated reference set",
+      "hoop earrings from unrelated reference set",
+      "hospital gown, oxygen cannula, hospital wristband",
+      "daylight stock washout",
+      "neon face paint or violet text",
+      "light studio background"
+    ]
+  },
+  "stylizationTiers": [
+    {
+      "id": "TIER_1",
+      "name": "Photoreal / Digital Twin",
+      "headToBody": "7.5-8 heads",
+      "use": "Flagship album covers, press kits, keynote-to-concert crossovers, realism music videos",
+      "shading": "Physically plausible skin subsurface scattering, pore-level detail, restrained neon bloom",
+      "lineWeight": "None; natural photographic edges",
+      "focalLengthMm": 85,
+      "minOutputPx": 3000
+    },
+    {
+      "id": "TIER_2",
+      "name": "Stylized Semi-Real / Neon-Graphic",
+      "headToBody": "7-7.5 heads",
+      "use": "Lyric videos, comic and storyboard sequences, merch, YouTube thumbnails, Canvas loops",
+      "shading": "Clean planes with restrained rim bloom, no cel-outline around the entire silhouette",
+      "lineWeight": "Selective 2px two-tone neon edge accents only",
+      "minOutputPx": 1280
+    },
+    {
+      "id": "TIER_3",
+      "name": "Low-Detail Silhouette / Iconic Avatar",
+      "headToBody": "Bust only",
+      "use": "Favicons, 48-64px DSP thumbnails, enamel pins, motion-reactive stage backdrops",
+      "shading": "Flat deep-space silhouette with pink-left and cyan-right rim cut and rectangular glasses negative space",
+      "asset": "an3s-music-design-system/svg/tier3-character-silhouette.svg",
+      "minOutputPx": 32
+    }
+  ],
+  "proportions": {
+    "tier1HeadHeightUnits": 1,
+    "tier1TotalHeads": 7.8,
+    "tier2TotalHeads": 7.2,
+    "landmarks": [
+      { "name": "head top", "fractionFromFeet": 1.0 },
+      { "name": "eye line", "fractionFromFeet": 0.945 },
+      { "name": "chin", "fractionFromFeet": 0.872 },
+      { "name": "shoulders", "fractionFromFeet": 0.818 },
+      { "name": "chest", "fractionFromFeet": 0.735 },
+      { "name": "waist", "fractionFromFeet": 0.615 },
+      { "name": "hips", "fractionFromFeet": 0.53 },
+      { "name": "knees", "fractionFromFeet": 0.285 },
+      { "name": "ankles", "fractionFromFeet": 0.055 },
+      { "name": "feet", "fractionFromFeet": 0.0 }
+    ],
+    "silhouetteLandmarks": [
+      "swept-back hair contour with side taper",
+      "square shoulder line with architectural blazer collar pop",
+      "thin rectangular glasses bridge and temple silhouette",
+      "trimmed mustache and compact goatee chin geometry",
+      "single halo arc framing head and shoulders",
+      "weighted stance with one foot forward by 6 degrees"
+    ],
+    "threeSecondTest": {
+      "flattenTo": ["solid black", "neon rim outline"],
+      "mustRemainLegibleAt64px": ["rectangular eyeglasses", "compact goatee", "swept hair contour", "blazer collar", "single halo arc"],
+      "testRule": "If any of the five landmarks disappear at 64x64, increase contrast of the rim cut before shipping."
+    },
+    "postureRules": [
+      "Weighted stance, spine neutral, shoulders level or angled 4-8 degrees",
+      "Hands: conductor precision, mixing-board focus, controlled mic grip, or contemplative chin rest",
+      "Never hunched, never clumsy, never generic stock pop-star pose"
+    ]
+  },
+  "expressions": [
+    {
+      "id": "EX-01",
+      "name": "Neutral Authority",
+      "context": "Flagship baseline and catalog anchor",
+      "geometry": "Level brows, direct eye contact, closed relaxed lips, square jaw",
+      "lightingShift": "Balanced 1:1 pink-left / cyan-right rim",
+      "do": "Hold stillness and direct gaze",
+      "dont": "Add grin or tilt head"
+    },
+    {
+      "id": "EX-02",
+      "name": "Studio Focus",
+      "context": "Console and production B-roll",
+      "geometry": "Eyes slightly narrowed, head angled down 8-12 degrees, lips neutral",
+      "lightingShift": "Cyan rim +10 percent, glasses lower rim glint",
+      "do": "Keep eyes visible through lenses",
+      "dont": "Hide eyes behind opaque reflection"
+    },
+    {
+      "id": "EX-03",
+      "name": "Mid-Verse Narrative",
+      "context": "Verse delivery and storytelling lyric video",
+      "geometry": "Relaxed parting lips, engaged eyes, brow lift 2mm",
+      "lightingShift": "Pink rim leads 1.2:1",
+      "do": "Match viseme to lyric phoneme",
+      "dont": "Over-articulate jaw"
+    },
+    {
+      "id": "EX-04",
+      "name": "Chorus Intensity",
+      "context": "Chorus and peak melodic hook",
+      "geometry": "Elevated brow tension, strong jaw, lips open 8-12mm",
+      "lightingShift": "Both rims +15 percent bloom, halo 1/4-beat pulse",
+      "do": "Stay composed and commanding",
+      "dont": "Shout with distorted face"
+    },
+    {
+      "id": "EX-05",
+      "name": "Pre-Drop Calm",
+      "context": "Chaos Gap silence before the drop",
+      "geometry": "Complete stillness, deep stare, closed lips, minimal micro-movement",
+      "lightingShift": "Rims dim 20 percent, halo dims to hairline",
+      "do": "Hold stillness for tension",
+      "dont": "Flash or strobe during the silence"
+    },
+    {
+      "id": "EX-06",
+      "name": "Crowd-Drop Release",
+      "context": "Rare drop release on stage",
+      "geometry": "Subtle asymmetric smirk, genuine eye lift, jaw unlocked",
+      "lightingShift": "Pink-to-cyan stage-wall sweep, halo steady",
+      "do": "Use restraint, maximum once per video",
+      "dont": "Wide teeth-baring grin"
+    },
+    {
+      "id": "EX-07",
+      "name": "Reflective / Acoustic Vulnerability",
+      "context": "Acoustic tier and stripped-back arrangement",
+      "geometry": "Softened gaze 15 degrees off-camera, slight lower-lid relaxation",
+      "lightingShift": "Neon rim -35 percent, neutral 5000K beauty key dominant",
+      "do": "Preserve glasses and goatee",
+      "dont": "Swap to daylight or remove eyewear"
+    },
+    {
+      "id": "EX-08",
+      "name": "Whisper / Intimate",
+      "context": "Tight close-up, whispered hook",
+      "geometry": "Lips nearly closed, brows level, eyes direct through lower lens",
+      "lightingShift": "Muted fill, cyan outer lens rim highlight only",
+      "do": "Keep iris detail crisp",
+      "dont": "Fog or white-out lenses"
+    },
+    {
+      "id": "EX-09",
+      "name": "Unfiltered Studio Laugh",
+      "context": "Candid behind-the-scenes and vlog only",
+      "geometry": "Eyes crinkled, open laugh, head tilt 10 degrees",
+      "lightingShift": "Neutral studio key, rims at 50 percent",
+      "do": "Keep glasses seated straight on bridge",
+      "dont": "Use on album covers or press portraits"
+    },
+    {
+      "id": "EX-10",
+      "name": "Glasses-Glint Calculation",
+      "context": "Teasers and title cards; maximum 10 percent of total frames",
+      "geometry": "Eyes steady behind controlled horizontal neon lens streak",
+      "lightingShift": "Horizontal pink-to-cyan streak across upper outer lens rim",
+      "do": "Leave at least 70 percent of each lens clear",
+      "dont": "Obscure pupils or turn lenses mirror-opaque"
+    },
+    {
+      "id": "EX-11",
+      "name": "Chaos Glitch / High Energy",
+      "context": "Drop peaks only, below 2 Hz flash ceiling",
+      "geometry": "Sharp 6-degree head tilt, brow tension, strong jaw",
+      "lightingShift": "Motion-blurred pink-left and cyan-right rim trails",
+      "do": "Keep facial geometry intact",
+      "dont": "Distort face, duplicate eyes, or strobe above 2 Hz"
+    },
+    {
+      "id": "EX-12",
+      "name": "Mentor / Keynote Bridge",
+      "context": "Parent AN3S advisory crossover",
+      "geometry": "Open attentive brows, composed half-smile, direct eye contact, blazer collar squared",
+      "lightingShift": "Balanced rim, halo reduced to 50 percent opacity so parent authority leads",
+      "do": "Use Executive Crossover wardrobe",
+      "dont": "Add stage smoke or club lighting"
+    }
+  ],
+  "visemeMap": [
+    { "viseme": "A", "phonemes": ["a", "ah", "æ"], "mouth": "Open 14-18mm, jaw dropped, lips relaxed" },
+    { "viseme": "E", "phonemes": ["e", "ɛ", "eɪ"], "mouth": "Open 8-10mm, corners slightly widened" },
+    { "viseme": "I", "phonemes": ["i", "ɪ"], "mouth": "Open 5-7mm, corners wide, teeth visible" },
+    { "viseme": "O", "phonemes": ["o", "ɔ", "oʊ"], "mouth": "Rounded 12-15mm vertical, lips pursed forward" },
+    { "viseme": "U", "phonemes": ["u", "ʊ"], "mouth": "Tight rounded 6-9mm, lips forward" },
+    { "viseme": "F/V", "phonemes": ["f", "v"], "mouth": "Lower lip tucked under upper teeth" },
+    { "viseme": "M/B/P", "phonemes": ["m", "b", "p"], "mouth": "Lips fully closed, bilabial press" },
+    { "viseme": "L", "phonemes": ["l", "ɫ"], "mouth": "Open 6-8mm, tongue tip at alveolar ridge" },
+    { "viseme": "Th", "phonemes": ["θ", "ð"], "mouth": "Tongue between teeth, slight jaw drop 4-6mm" },
+    { "viseme": "Rest", "phonemes": ["silence", "breath"], "mouth": "Closed relaxed, neutral jaw" }
+  ],
+  "wardrobeTiers": [
+    {
+      "id": "WD-01",
+      "name": "Flagship Stage / Headliner",
+      "context": "Headliner shows, key art, flagship cover",
+      "garments": "Matte obsidian deep-space architectural jacket, tonal collared shirt or mock-neck, tailored trousers, dark boots",
+      "details": "Concealed pink left-seam and cyan right-seam light piping, subtle glowing numeral 3 lapel pin, minimal rings",
+      "forbidden": "White suits, random neon patches, chains, studs"
+    },
+    {
+      "id": "WD-02",
+      "name": "Studio / Architect",
+      "context": "Production sessions, studio B-roll, stems breakdown",
+      "garments": "Structured dark utility overshirt or fitted tee and hoodie layer, dark tailored pants",
+      "details": "Open-back studio headphones with pink left ring and cyan right ring, wristwatch, console and cable silhouette",
+      "forbidden": "Club wear, costume jewellery"
+    },
+    {
+      "id": "WD-03",
+      "name": "Street / Promo / Editorial",
+      "context": "Editorial shoots, street promo, tour posters",
+      "garments": "Tailored dark trench or bomber over fine knitwear, clean dark leather boots or sneakers",
+      "details": "Subtle circuit-embossed fabric texture, low-contrast tonal hardware",
+      "forbidden": "Bright prints, oversized logos"
+    },
+    {
+      "id": "WD-04",
+      "name": "Acoustic / Raw / Intimate",
+      "context": "Acoustic sessions, ballads, bilingual lyric videos",
+      "garments": "Stripped-back charcoal or obsidian knit, rolled-sleeve dark shirt",
+      "details": "Neon rim intensity -35 percent, warmer natural skin fill, no light piping",
+      "forbidden": "Full stage rig, heavy glow"
+    },
+    {
+      "id": "WD-05",
+      "name": "Executive Crossover",
+      "context": "Parent AN3S keynote, advisory, investor and press bridge",
+      "garments": "Classic tailored dark navy blazer, open-collar crisp light-blue dress shirt echoing the original founder portrait",
+      "details": "No glow piping, no lapel pin, neutral lighting with single restrained halo at 50 percent opacity",
+      "forbidden": "Stage smoke, neon face lighting, merchandise branding"
+    }
+  ],
+  "signatureProps": [
+    { "id": "PR-01", "name": "Modular Analog Synth Unit", "polarity": "Pink left patch cables, cyan right patch cables", "geometry": "Flat-top bevelled chassis echoing numeral 3" },
+    { "id": "PR-02", "name": "Dual-Ring Condenser Mic", "polarity": "Pink outer ring left, cyan inner ring right", "geometry": "Vertical cylindrical body on low-profile shock mount, no melting cables" },
+    { "id": "PR-03", "name": "Controller / Keytar", "polarity": "Matte-black translucent body, cyan circuit trace along right edge", "geometry": "Clean keybed, pink left trigger pad" },
+    { "id": "PR-04", "name": "Engraved In-Ear Monitors", "polarity": "Pink left shell, cyan right shell, deep-space faceplate", "geometry": "Symmetrical moulded shells, no extra wires" },
+    { "id": "PR-05", "name": "Holographic Vinyl Disc", "polarity": "Concentric pink-to-blue halo arcs, deep-space center label", "geometry": "12-inch disc, 100mm label, 7.24mm spindle" },
+    { "id": "PR-06", "name": "Compact Cassette Artifact", "polarity": "Deep-space shell, gradient-neon spine, cyan window", "geometry": "Two spools, exact rectangular housing" }
+  ],
+  "pbrMaterials": [
+    { "name": "Matte Wool-Blend Blazer", "roughness": 0.82, "metallic": 0.0, "specular": 0.35 },
+    { "name": "Satin Shirt Sheen", "roughness": 0.48, "metallic": 0.0, "specular": 0.5 },
+    { "name": "Brushed Gunmetal Eyewear", "roughness": 0.32, "metallic": 0.85, "specular": 0.6 },
+    { "name": "Iridescent Carbon Weave", "roughness": 0.4, "metallic": 0.25, "specular": 0.55 },
+    { "name": "Optical Anti-Reflective Glass", "roughness": 0.04, "metallic": 0.0, "transmission": 0.96, "ior": 1.52 },
+    { "name": "Skin Subsurface Scattering", "sssRadius": "1.0, 0.35, 0.2", "sssScale": 0.12, "roughness": 0.45 }
+  ],
+  "lightingRig": {
+    "beautyKey": { "angleDeg": "35 left-front, 20 above", "kelvin": "5000-5600K", "ratioToRim": "0.45", "role": "Preserve natural skin tone, prevent sickly magenta or corpse-cyan cast" },
+    "pinkRim": { "angleDeg": "120 camera-left, 15 above", "hex": "#fb49b6", "intensityRatio": "1.0", "role": "Left shoulder, cheek and hair separation" },
+    "cyanRim": { "angleDeg": "120 camera-right, 15 above", "hex": "#48e1fd", "secondary": "#2476f0", "intensityRatio": "1.0", "role": "Right shoulder, cheek and hair separation" },
+    "fill": { "angleDeg": "30-45 off-axis", "kelvin": "5200K", "intensityRatio": "0.25", "role": "Eye visibility, no lens white-out" },
+    "haloBacklight": { "hex": "#fb49b6", "midpoint": "#9020ca", "end": "#2476f0", "count": 1, "role": "Single neon ring behind head and shoulders" },
+    "hairShoulderRule": "Rim separation bright enough to clear #03041d, clipped white pixels below 1 percent of silhouette area",
+    "glareControl": "No direct frontal specular source; outer lens rim glint only; irises and pupils 100 percent legible"
+  },
+  "rig3D": {
+    "targets": ["Blender 4.x", "Unreal Engine 5", "MetaHuman", "Live2D"],
+    "lod": [
+      { "level": "LOD0", "triangles": 120000, "use": "Close-up hero" },
+      { "level": "LOD1", "triangles": 48000, "use": "Stage and mid-shot" },
+      { "level": "LOD2", "triangles": 12000, "use": "Real-time mobile and Canvas" },
+      { "level": "LOD3", "triangles": 2500, "use": "64px avatar and LED wall instancing" }
+    ],
+    "blendshapes": ["browInnerUp", "browOuterUp", "eyeSquintLeft", "eyeSquintRight", "jawOpen", "mouthFunnel", "mouthPress", "mouthSmileLeft", "mouthSmileRight", "mouthFrownLeft", "mouthFrownRight", "tongueOut", "viseme_A", "viseme_E", "viseme_I", "viseme_O", "viseme_U", "viseme_FV", "viseme_MBP", "viseme_L", "viseme_Th", "viseme_Rest"],
+    "boneHierarchy": ["root", "pelvis", "spine_01", "spine_02", "chest", "neck", "head", "jaw", "eye_L", "eye_R", "clavicle_L", "upperArm_L", "forearm_L", "hand_L", "finger_L_01..05", "clavicle_R", "upperArm_R", "forearm_R", "hand_R", "finger_R_01..05", "thigh_L", "calf_L", "foot_L", "thigh_R", "calf_R", "foot_R", "jacketHem_L", "jacketHem_R"],
+    "physics": ["hair top sweep subtle damp spring", "jacket hem 0.15 damping", "no cloth clipping through eyeglass temples"],
+    "hdriLut": "Neon Night studio HDRI with pink-left and cyan-right panels; ACES filmic LUT; no daylight sky"
+  },
+  "antiDriftTable": [
+    { "failure": "Age drift", "prevention": "Fix birth-decade-neutral adult 38-46 presentation; lock anchor seed and reference weight 0.75" },
+    { "failure": "Beard morphing into full beard or clean shave", "prevention": "Explicit trimmed mustache plus compact goatee token in every positive prompt and every caption" },
+    { "failure": "Missing, rounded or oversized eyeglasses", "prevention": "Thin dark rectangular frame anchor in every caption and negative prompt; 3-second 64px glasses test" },
+    { "failure": "Pink and cyan swapped sides", "prevention": "Polarity lock string in every prompt; automated left/right pixel luminance check on delivery" },
+    { "failure": "Extra hands or fingers", "prevention": "Negative prompt clause; hands either out of frame or locked to one of four approved gestures" },
+    { "failure": "Neon face paint or violet text", "prevention": "Explicit negative clause; violet restricted to halo midpoint and gradient only" },
+    { "failure": "Melting mic or instrument geometry", "prevention": "Prop IDs PR-01 through PR-06 only; straight rigid geometry in negative prompt" },
+    { "failure": "Daylight washout or white studio background", "prevention": "deep-space ground token in every prompt; negative clause for white, daylight, light gray" }
+  ],
+  "negativePromptMaster": "light theme, white background, light gray studio, daylight, sunset, warm amber wash, neon face paint, violet text, pink and cyan swapped sides, wrong polarity, missing eyeglasses, round eyeglasses, oversized glasses, opaque white lens reflection, full bushy beard, clean shaven, cheek scar, compass rose chest tattoo, hoop earrings, hospital gown, oxygen cannula, extra fingers, extra hands, fused fingers, melting microphone, distorted synth keys, cartoon eyes, mascot, emoji, exclamation mark, drop shadow, double halo, angel wings, religious iconography, illegible eyes, anime cel shading, lowercase AN3S, ANES, An3s, A.N.3.S",
+  "eras": [
+    { "id": "ERA-0", "strataYears": "2000-2022", "name": "Est. 2003 Foundations", "visual": "Parent AN3S executive identity, cyan Est. 2003 tick on Strata" },
+    { "id": "ERA-1", "strataYears": "2023-2024", "name": "Signal Debut", "visual": "Tier 1 portrait locked, single halo, WD-01 and WD-05, first catalog IDs" },
+    { "id": "ERA-2", "strataYears": "2025-2026", "name": "Chaos Synthesis", "visual": "Audio-reactive halo, companion entity for instrumental tracks, AI disclosure badges" },
+    { "id": "ERA-3+", "strataYears": "2027 onward", "name": "Future Eras", "visual": "Same identity anchors; wardrobe and production technique may evolve, face and eyewear do not" }
+  ],
+  "collaboratorRules": {
+    "dualLighting": "Split dual-lighting balance at 50/50 pink-left and cyan-right across the pair; never give the guest the pink lead while the AN3S persona takes cyan",
+    "haloHierarchy": "One halo total, centered on the AN3S-Music persona; guest receives rim light only, never a second halo",
+    "likenessConsent": "Written likeness consent and AI-model training opt-in required before any guest digital twin; default to live photography for guests",
+    "aestheticIntegration": "If guest wardrobe conflicts with dark/neon law, place guest in a separate notched panel or framed portrait rather than recolouring their likeness"
+  }
+}
