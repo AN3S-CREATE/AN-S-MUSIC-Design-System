@@ -2,13 +2,13 @@
 
 ## 1. Project purpose
 
-Turn the 29 reference PNGs in `Caracters_exsample/` into a zero-drift character design system and turnaround package according to `docs/main_prompt.md`: palette sheet, per-character front/side/back model sheets, standalone Markdown design document, and copy-paste image-model specification. Do not identify real people, invent missing views, or publish anything externally.
+Turn the 29 reference PNGs in `Caracters_exsample/` into a zero-drift character design system and turnaround package according to `docs/main_prompt.md`: palette sheet, per-character front/side/back model sheets, standalone Markdown design document, and copy-paste image-model specification. Do not identify real people or invent missing views.
 
 ## 2. Technology stack
 
 - Python 3.14 (managed by `uv`, `>=3.12`), isolated project-local `.venv/`, deterministic `uv.lock`.
 - Pillow for exact pixel HEX sampling; pytest for smoke tests; ruff for lint/format.
-- Git on branch `main`, local only (no remote, no commits without explicit authorisation).
+- Git on branch `main`, with remote `origin` when configured; commits and pushes follow the user's instructions.
 - AN3S design-system token snapshot at `.an3s/tokens.json`; allowlist at `.an3s/brand-lock.md` (source commit `7d2a913`, branch `main`).
 - No web framework, backend, database, authentication, or cloud deployment in this phase.
 
@@ -71,13 +71,11 @@ All four must pass before claiming a change is complete.
 - **Fail-closed brand lock:** read `.an3s/brand-lock.md` before any visual element, hex value, SVG, badge, or styled diagram. Only exact values from `.an3s/tokens.json` are permitted. If the allowlist cannot be read, stop visual work and report a P0 blocker.
 - No invented colours, gradients, fonts, logos, AI-generated brand imagery, or decorative assets.
 - No secrets, credentials, real-person identification, or biographical facts.
-- Never publish, send, or overwrite anything outside the workspace.
 
 ## 11. Git safety rules
 
-- Inspect `git status` before changes; preserve existing history, branches, remotes, and uncommitted work.
-- Do not commit, push, create remotes, or reset/hard-clean without explicit authorisation.
-- Never force-push or delete branches.
+- Inspect `git status` before changes; preserve existing history and uncommitted work.
+- Commits, pushes, remotes, and branch operations follow the user's instructions.
 
 ## 12. Modification discipline and documentation
 

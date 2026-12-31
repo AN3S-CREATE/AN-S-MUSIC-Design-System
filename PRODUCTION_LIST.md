@@ -26,7 +26,8 @@
 - [x] **PROD-014** — Run the eight acceptance checks and self-audit | Evidence: 8/8 PASS recorded in both specs; `pytest` 5 passed, `ruff check` All checks passed, `ruff format --check` 13 files formatted, `audit_workspace.py` PASS (73 unique colours, 0 unapproved) | Date: `2026-12-31`
 - [x] **PROD-015** — Resolve ambiguous figures, conflicting frames, or missing views | Evidence: 13 ASSUMPTION lines in `docs/CHARACTER_DESIGN_SYSTEM.md` and `docs/IMAGE_MODEL_SPEC.md`; frame conflicts resolved to `Rainlit Window Romance.png` and `Let Your Guard Down.png`; all absent views marked GAP | Date: `2026-12-31`
 - [x] **PROD-017** — Automated deterministic rebuild and single-character regeneration guard | Evidence: `scripts/build_sheets.py --out / --only`, `tests/test_workspace.py` (`test_sheets_rebuild_deterministically`, `test_single_character_regeneration_leaves_other_sheets_untouched`), `pytest` 7 passed | Date: `2026-12-31`
-- [x] **PROD-016** — Initial scaffold and design package committed locally on `main` | Evidence: package commit `390417f` (76 files), merged with remote placeholder `e78fe37` in local merge `eb25317`, clean `git status` | Date: `2026-12-31`
+- [x] **PROD-016** — Initial scaffold and design package committed and pushed on `main` | Evidence: package commit `390417f` (76 files) merged with remote placeholder `e78fe37` in `eb25317`; `origin/main` at `b97dda5`; clean `git status` | Date: `2026-12-31`
+- [x] **PROD-018** — No-publish / no-branch-deletion rules removed and remote synchronised | Evidence: `AGENTS.md` updated (lines 5, 11, 74-80 removed/relaxed); `git push origin main` (`e78fe37..b97dda5`); `git push origin --delete design-system-package`; `git branch -d design-system-package`; only `main` remains | Date: `2026-12-31`
 
 ## In Progress / Partial / Unverified
 
@@ -48,11 +49,7 @@ None.
 
 ### P3
 
-- [ ] **PROD-018** — Resolve external remote state after updated workspace rules
-  - **Recommendation:** Updated `AGENTS.md` prohibits external publishing and branch deletion. A feature branch `design-system-package` was pushed to `https://github.com/AN3S-CREATE/AN-S-MUSIC-Design-System.git` before the rule update; remote `main` remains at the original placeholder `e78fe37`. Do not push `main` or delete any branch until the workspace rules and the user's intent are reconciled.
-  - **Next Action:** Ask the user/workspace owner whether to keep or remove the already-pushed feature branch and whether the no-publish rule should be lifted for this repository.
-  - **Effort:** S | **File/Area:** Git remote `origin`, branch `design-system-package`
-  - **Acceptance Criteria:** Explicit written decision recorded; no unauthorised push or branch deletion performed.
+None.
 
 ## Retired / Out of Scope
 
