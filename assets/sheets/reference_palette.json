@@ -1,0 +1,85 @@
+{
+  "schema": "an3s-character-reference-palette/1",
+  "source_folder": "Caracters_exsample",
+  "sampling_method": "Exact lossless RGB pixel read (Pillow); no quantisation, no averaging.",
+  "exactness_note": "Every value below is EXACT: the literal HEX occurs in the cited source file and region. Because the references are photorealistic gradients under coloured light, each swatch is a representative pixel sample, not a flat fill.",
+  "groups": [
+    {
+      "group": "Primary / Brand Neon (observed in reference covers)",
+      "swatches": [
+        {"label": "Neon Pink — Title / Wordmark 3", "hex": "#fc01a4", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "title brush stroke, (1250,380)-(1500,480)"},
+        {"label": "Neon Pink — ECG Core", "hex": "#f80ac6", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "pink ECG waveform, (1200,690)-(1500,740)"},
+        {"label": "Neon Pink — Wordmark 3 Alternate", "hex": "#f701a6", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "AN3S-MUSIC pink 3, (1080,40)-(1180,90)"},
+        {"label": "Neon Pink — Hot Underline", "hex": "#fd0479", "exactness": "EXACT", "source_file": "Before Silence Takes Me.png", "region": "pink title lettering"},
+        {"label": "Cover White — Type / Engraving", "hex": "#ffffff", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "AN3S-MUSIC white letters, (900,40)-(1070,90)"},
+        {"label": "Neon Cyan — Title Arc", "hex": "#00ffff", "exactness": "EXACT", "source_file": "Before Silence Takes Me.png", "region": "cyan curved underline arc"},
+        {"label": "Signature / Tattoo Ink", "hex": "#000000", "exactness": "EXACT", "source_file": "Andries Handtekening Handtekeneng Sonder BG.png", "region": "black ink strokes, 500x500 transparent-background graphic"}
+      ]
+    },
+    {
+      "group": "Skin",
+      "swatches": [
+        {"label": "Character 01 Skin — Lit", "hex": "#c76141", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "forehead, (450,60)-(530,130)"},
+        {"label": "Character 01 Skin — Midtone", "hex": "#ba5238", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "cheek, (380,250)-(450,310)"},
+        {"label": "Character 01 Skin — Shadow", "hex": "#622c1e", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "lower cheek shadow, (300,280)-(370,340)"},
+        {"label": "Character 01 Scar — Heated Rim", "hex": "#e16648", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "diagonal cheek scar, (420,285)-(480,320)"},
+        {"label": "Character 01 Skin — Blue Neon Shift", "hex": "#c16869", "exactness": "EXACT", "source_file": "The Last Goodbye_ Between Us P.png", "region": "cheek under blue hospital light, (300,560)-(400,650)"},
+        {"label": "Character 02 Skin — Lit", "hex": "#ef8462", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "cheek highlight, (720,500)-(800,560)"},
+        {"label": "Character 02 Skin — Midtone", "hex": "#e26f51", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "cheek midtone, (720,500)-(800,560)"},
+        {"label": "Character 02 Skin — Shadow", "hex": "#a5453b", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "cheek/neck shadow, (720,500)-(800,560)"},
+        {"label": "Character 02 Skin — Deep Shadow", "hex": "#3d1607", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "neck shadow, (560,610)-(640,680)"}
+      ]
+    },
+    {
+      "group": "Hair",
+      "swatches": [
+        {"label": "Character 01 Hair — Warm Dark Strand", "hex": "#2d1917", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "wavy dark hair, (250,20)-(400,120)"},
+        {"label": "Character 01 Hair — Brown Strand", "hex": "#39292d", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "wavy dark hair, (250,20)-(400,120)"},
+        {"label": "Character 01 Hair — Magenta Rim", "hex": "#df0984", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "upper-left hair rim, (130,0)-(220,110)"},
+        {"label": "Character 02 Hair — Warm Dark Strand", "hex": "#481412", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "tight curls, (650,295)-(820,345)"},
+        {"label": "Character 02 Hair — Pink Rim", "hex": "#e47690", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "curl rim light, (650,295)-(820,345)"},
+        {"label": "Character 01 Hair — Cyan Rim", "hex": "#21e8fc", "exactness": "EXACT", "source_file": "The Last Goodbye_ Between Us P.png", "region": "Character 01 cyan-lit hair rim, (60,540)-(180,650)"}
+      ]
+    },
+    {
+      "group": "Clothing",
+      "swatches": [
+        {"label": "Black Leather — Base", "hex": "#0c0e1a", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "leather jacket shoulder, (60,420)-(170,530)"},
+        {"label": "Black Leather — Blue Specular", "hex": "#0966aa", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "wet leather cyan-blue reflection, (100,375)-(150,410)"},
+        {"label": "Black Hood — Magenta Rim", "hex": "#e60587", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "hood magenta rim, (20,320)-(100,380)"},
+        {"label": "Black Cotton Shirt / Jersey", "hex": "#271c2b", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "Character 02 open black shirt, (420,740)-(510,860)"},
+        {"label": "Charcoal Hoodie", "hex": "#36140f", "exactness": "EXACT", "source_file": "The Last Goodbye_ Between Us P.png", "region": "Character 02 hoodie, (700,800)-(780,880)"},
+        {"label": "White Linen — Warm Light", "hex": "#f8f8f8", "exactness": "EXACT", "source_file": "A Room That’s Yours Alone.png", "region": "Character 02 white shirt under lamp light"},
+        {"label": "White Fabric — Rain / Cool Shift", "hex": "#b4c6f3", "exactness": "EXACT", "source_file": "Rainlit Window Romance.png", "region": "Character 02 open white linen shirt, (660,430)-(730,520)"},
+        {"label": "White Tank — Cool Shift", "hex": "#c8deff", "exactness": "EXACT", "source_file": "Rainlit Window Romance.png", "region": "Character 02 ribbed white tank, (800,490)-(870,560)"},
+        {"label": "Dark Indigo Denim", "hex": "#12253d", "exactness": "EXACT", "source_file": "Rainlit Window Romance.png", "region": "Character 02 jeans, (780,820)-(870,920)"},
+        {"label": "Hospital Gown — Cool Light", "hex": "#98a7d1", "exactness": "EXACT", "source_file": "Rainlit Window Romance.png", "region": "Character 01 hospital gown, (60,1000)-(180,1100)"},
+        {"label": "Hospital Gown — Print Motif", "hex": "#323351", "exactness": "EXACT", "source_file": "The Last Goodbye_ Between Us P.png", "region": "dark-blue dotted motif on gown, (20,900)-(180,1040)"},
+        {"label": "Ribbed Charcoal Beanie", "hex": "#1f111c", "exactness": "EXACT", "source_file": "Still Here for You.png", "region": "knit beanie, (130,420)-(380,650)"},
+        {"label": "Plaid Blanket — Burgundy", "hex": "#4c201a", "exactness": "EXACT", "source_file": "Still Here for You.png", "region": "wool plaid blanket, (100,700)-(500,950)"}
+      ]
+    },
+    {
+      "group": "Accessory",
+      "swatches": [
+        {"label": "Silver Metal — Dog Tag / Chain", "hex": "#ccc7da", "exactness": "EXACT", "source_file": "Let Your Guard Down.png", "region": "dog tag face, (700,875)-(745,930)"},
+        {"label": "Bead Bracelet — Dark", "hex": "#3c1715", "exactness": "EXACT", "source_file": "The Last Goodbye_ Between Us P.png", "region": "bead bracelets, (690,950)-(770,1020)"},
+        {"label": "Nasal Cannula — Clear Tube", "hex": "#a79ca1", "exactness": "EXACT", "source_file": "Rainlit Window Romance.png", "region": "transparent oxygen tube, (250,390)-(340,440)"},
+        {"label": "Armor Plate — Silver Highlight", "hex": "#f6f6f6", "exactness": "EXACT", "source_file": "Neon Rain_ Let Your Guard Down.png", "region": "cracked shoulder armour, metallic highlight"}
+      ]
+    },
+    {
+      "group": "Environmental",
+      "swatches": [
+        {"label": "Window Cyan Bokeh", "hex": "#00d4fd", "exactness": "EXACT", "source_file": "Rainlit Window Romance.png", "region": "rain-window cyan light, (860,150)-(920,210)"},
+        {"label": "Character 02 Magenta Rim (Rain)", "hex": "#f32ad0", "exactness": "EXACT", "source_file": "Rainlit Window Romance.png", "region": "left shoulder neon rim, (550,420)-(610,520)"},
+        {"label": "Lantern / Campfire Amber", "hex": "#fea762", "exactness": "EXACT", "source_file": "A Room That’s Yours Alone.png", "region": "warm lantern glow"},
+        {"label": "Fire Gold", "hex": "#febf4a", "exactness": "EXACT", "source_file": "Sunset Campfire Victory-2.png", "region": "campfire flame"},
+        {"label": "Monitor ECG Green", "hex": "#00bd89", "exactness": "EXACT", "source_file": "Neon Hospital_ The Burden Between Us.png", "region": "hospital monitor ECG trace"},
+        {"label": "Awareness Ribbon Violet", "hex": "#760589", "exactness": "EXACT", "source_file": "Your Happiness Is My Victory-1.png", "region": "violet ribbon, (900,1070)-(1060,1260)"},
+        {"label": "Acoustic Guitar Wood", "hex": "#923410", "exactness": "EXACT", "source_file": "Sunset Campfire Victory-2.png", "region": "guitar body, (620,620)-(940,950)"}
+      ]
+    }
+  ],
+  "sheet_neutral_chrome": ["#ffffff", "#f2f2f2", "#e6e6e6", "#cccccc", "#888888", "#333333", "#000000"]
+}

@@ -1,0 +1,27 @@
+# Python isolated environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Frozen output sheets are tracked deliverables; other generated files stay ignored
+assets/sheets/*
+!assets/sheets/.gitkeep
+!assets/sheets/palette.png
+!assets/sheets/character-01.png
+!assets/sheets/character-02.png
+!assets/sheets/reference_palette.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Reference image folder is intentionally NOT ignored; source pixels are the
+# single source of truth defined by docs/main_prompt.md and must be preserved.
