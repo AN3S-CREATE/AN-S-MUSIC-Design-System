@@ -1,0 +1,27 @@
+[project]
+name = "an3s-character-design-system"
+version = "0.1.0"
+description = "Workspace for reverse-engineering AN3S character references into a zero-drift visual design system and turnaround package."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=11.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.9.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = [".venv", "Caracters_exsample", "assets"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
